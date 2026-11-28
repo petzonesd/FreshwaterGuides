@@ -399,3 +399,10 @@ NOTE: no fetched care sources (WebFetch blocked unattended); checks from general
 - knight-goby, spotfin-goby-cichlid, mosquitofish, bowfin: ranges and scientific names checked, OK.
 - FLAG for Roger: California legality of bowfin (Amia calva) and pike livebearer (Belonesox belizanus) is unverified; check CDFW restricted list (Title 14 CCR 671) and remove if listed.
 Next up: care_data3.py from tambaqui.
+
+## 2026-11-28 (8 entries; care_data3.py: tambaqui .. jaguar-catfish)
+NOTE: no fetched care sources (WebSearch returns links only, WebFetch blocked unattended); checks from general hobby knowledge.
+- green-sunfish: min tank 55 -> 75 gal (aggressive, big mouth). bluegill: min tank 75 -> 100 gal (grows to 8-10+ in, group). climbing-perch: min tank 55 -> 75 gal (6-9 in, escape artist). bronze-featherback: size 12-20 -> 12-24 in; min tank 150 -> 180 gal.
+- tambaqui, electric-catfish, river-stingray, jaguar-catfish: ranges and scientific names checked, OK.
+- FLAG for Roger (CA legality unverified, check CDFW Title 14 CCR 671 restricted list): bluegill and green sunfish (sportfish rules on live possession), electric catfish, climbing perch, bowfin, pike livebearer. Not removed automatically.
+Next up: care_data3.py from blue-phantom-pleco.

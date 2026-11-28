@@ -191,3 +191,6 @@ Guides: 652 (+1: Sierra Leone dwarf tetra). Sitemap WebFetch still blocked unatt
 
 ## 2026-11-27 update
 Guides: 661 (+0). Petzonesd sitemap still unreachable unattended; staples saturated, remaining gaps rare/uncertain (Hemirhamphodon, Aphanius, Apistogrammoides, Hoplias), so no padding. Real photos: 27 of 661. data.json ~620 KB raw (over 400 KB line). Note: clone must be unshallowed (git fetch --unshallow) or build_care.py writes wrong datePublished into ~530 pages.
+
+## 2026-11-28 update
+Guides: 662 (+1: brown pencilfish). Re-checked ~300 more genus/common names (tetras, mbuna/peacocks, plecos, loaches, plants, inverts, amphibians) against data.json: only Hemirhamphodon, Aphanius, Danionella, Otopharynx, Tyrannochromis, Trematocranus remain, all rare/specialist, so no padding. Left out for CA legality: marbled crayfish, yabby (restricted/invasive). Pet Zone sitemap still unreachable unattended.
