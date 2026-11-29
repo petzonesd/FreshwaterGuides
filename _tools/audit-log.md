@@ -406,3 +406,9 @@ NOTE: no fetched care sources (WebSearch returns links only, WebFetch blocked un
 - tambaqui, electric-catfish, river-stingray, jaguar-catfish: ranges and scientific names checked, OK.
 - FLAG for Roger (CA legality unverified, check CDFW Title 14 CCR 671 restricted list): bluegill and green sunfish (sportfish rules on live possession), electric catfish, climbing perch, bowfin, pike livebearer. Not removed automatically.
 Next up: care_data3.py from blue-phantom-pleco.
+
+## 2026-11-29 (8 entries; care_data3.py: blue-phantom-pleco .. blunthead-cichlid)
+NOTE: no fetched care sources (WebFetch blocked unattended); checks from general hobby knowledge.
+- cairns-rainbowfish: size 4-4.5 -> 4-5 in; min tank 40 -> 55 gal (active school wants a long tank).
+- blue-phantom-pleco, false-rummynose-tetra, bluefin-killifish, schomburgks-leaffish, rachows-pyrrhulina, rhamphochromis, blunthead-cichlid: ranges and scientific names checked, OK.
+Next up: care_data3.py from the entry after blunthead-cichlid (debauwi-catfish).
