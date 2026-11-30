@@ -1,5 +1,8 @@
 # Coverage: species Pet Zone sells that still lack a guide
 
+## 2026-11-30 update
+Guides: 663 (+1: forest halfbeak). Re-scanned ~140 staples, plants and cichlids against data.json: only copper tetra (naming unsure), Orange Sunset-type morph names and Aphanius remain, so no padding. Petzonesd sitemap still unreachable unattended. Real photos: 27 of 663. data.json 624 KB raw (over 400 KB line).
+
 ## 2026-11-29 update
 Guides: 662 (+0). Re-scanned ~140 staple names and plant genera against data.json: only copper tetra, Hemirhamphodon, Apistogrammoides, Leptobarbus, Osteochilus, Characidium, Aphanius and Hemigrammus bleheri (rummy-nose; naming unsure) are absent, all rare or uncertain, so no padding. Petzonesd sitemap still unreachable unattended. Real photos: 27 of 662. data.json 612 KB raw (over 400 KB line; ~130 KB gzip).
 
