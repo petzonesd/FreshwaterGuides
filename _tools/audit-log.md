@@ -412,3 +412,9 @@ NOTE: no fetched care sources (WebFetch blocked unattended); checks from general
 - cairns-rainbowfish: size 4-4.5 -> 4-5 in; min tank 40 -> 55 gal (active school wants a long tank).
 - blue-phantom-pleco, false-rummynose-tetra, bluefin-killifish, schomburgks-leaffish, rachows-pyrrhulina, rhamphochromis, blunthead-cichlid: ranges and scientific names checked, OK.
 Next up: care_data3.py from the entry after blunthead-cichlid (debauwi-catfish).
+
+## 2026-11-30 (8 entries; care_data3.py: debauwi-catfish .. silver-hemiodus)
+NOTE: no fetched care sources (WebFetch blocked unattended); checks from general hobby knowledge.
+- debauwi-catfish: min tank 30 -> 40 gal (active school). porthole-rasbora: size 4-5 -> 4-6 in; min tank 30 -> 55 gal (long tank, group of 8+); text now says four feet long. guntea-loach: temp 68-79 -> 72-79 F. galaxy-pleco: size 5-6 -> 6-8 in; min tank 55 -> 75 gal (territorial, big for an L-number). silver-hemiodus: size 6-7 -> 6-8 in.
+- vietnamese-cardinal-minnow, blue-axelrodi-rasbora, rhinogobius: ranges and scientific names checked, OK.
+Next up: care_data3.py from borneo-sucker-loach.
