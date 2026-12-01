@@ -200,3 +200,6 @@ Guides: 661 (+0). Petzonesd sitemap still unreachable unattended; staples satura
 
 ## 2026-11-28 update
 Guides: 662 (+1: brown pencilfish). Re-checked ~300 more genus/common names (tetras, mbuna/peacocks, plecos, loaches, plants, inverts, amphibians) against data.json: only Hemirhamphodon, Aphanius, Danionella, Otopharynx, Tyrannochromis, Trematocranus remain, all rare/specialist, so no padding. Left out for CA legality: marbled crayfish, yabby (restricted/invasive). Pet Zone sitemap still unreachable unattended.
+
+## 2026-12-01 update
+Guides: 663. Pet Zone sitemap still unreachable unattended; hobby staples remain saturated, so no padding added today. Audit continued (see audit-log.md). QA: validate, labels, embed, service, match, mobile, compare all pass.

@@ -418,3 +418,9 @@ NOTE: no fetched care sources (WebFetch blocked unattended); checks from general
 - debauwi-catfish: min tank 30 -> 40 gal (active school). porthole-rasbora: size 4-5 -> 4-6 in; min tank 30 -> 55 gal (long tank, group of 8+); text now says four feet long. guntea-loach: temp 68-79 -> 72-79 F. galaxy-pleco: size 5-6 -> 6-8 in; min tank 55 -> 75 gal (territorial, big for an L-number). silver-hemiodus: size 6-7 -> 6-8 in.
 - vietnamese-cardinal-minnow, blue-axelrodi-rasbora, rhinogobius: ranges and scientific names checked, OK.
 Next up: care_data3.py from borneo-sucker-loach.
+
+## 2026-12-01 (8 entries; care_data3.py: borneo-sucker-loach .. banded-knifefish)
+NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
+- aspidoras: min tank 15 -> 20 gal (group of 6+). callochromis: size 4-6 -> 4-7 in; min tank 55 -> 75 gal. bigmouth-cichlid: min tank 150 -> 180 gal (14 in, rock-heavy). simochromis: size 6 -> 6-8 in. banded-knifefish: min tank 125 -> 180 gal (up to 24 in).
+- borneo-sucker-loach, thai-micro-crab, chalinochromis: ranges and scientific names checked, OK.
+Next up: care_data3.py from the entry after banded-knifefish.
