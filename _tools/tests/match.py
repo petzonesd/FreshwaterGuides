@@ -3,6 +3,14 @@ import sys;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from common import *
 # (title, expected slug or None) -- expected None means must NOT match anything (supply) ; 'ANY' means unmatched or the slug ok
 CASES=[
+("Zamora Catfish Merodontotus tigrinus","zamora-catfish"),
+("Flagtail Prochilodus Small","flagtail-prochilodus"),
+("Sun Catfish","sun-catfish"),
+("Garra Rufa Doctor Fish","garra-rufa"),
+("South American Lungfish","south-american-lungfish"),
+("Axelrod Rasbora Blue Neon Danio","blue-axelrodi-rasbora"),
+("Seachem Purigen 100ml",None),
+("Hikari Jumbo Carnisticks 17.6 oz",None),
 ("Pygmy Swordtail","pygmy-swordtail"),("Yucatan Sailfin Molly","yucatan-sailfin-molly"),("Grass Tetra","grass-tetra"),("Pygmy Swordtail Food Flakes",None),("Moon Platy","platy"),("Tuxedo Platy","platy"),("Green Swordtail","swordtail"),("Black Paradise Fish","paradise-fish"),("Water Clover Marsilea","marsilea"),("Moon Platy Food",None),("Grass Tetra Micro Pellets",None),("Butterfly Pleco L168","butterfly-pleco"),("Butterfly Pleco Algae Wafers",None),("Mangrove Killifish","mangrove-killifish"),("Black Morpho Tetra","black-morpho-tetra"),("Black Morpho Tetra Micro Pellets",None),("Tanganyika Killifish Lamprichthys","tanganyika-killifish"),("Yamato Shrimp","amano-shrimp"),("Giant Duckweed","duckweed"),("Neon Tetra Flakes",None),
 ("Aspidoras Pauciradiatus","aspidoras"),("Callochromis Macrops","callochromis"),("Bigmouth Cichlid Lobochilotes Labiatus","bigmouth-cichlid"),("Simochromis Diagramma","simochromis"),("Chalinochromis Brichardi","chalinochromis"),("Banded Knifefish Gymnotus Carapo","banded-knifefish"),("Merry Widow Livebearer","merry-widow-livebearer"),("Kubotai Rasbora","kubotai-rasbora"),("Harlequin Rasbora","harlequin-rasbora"),("Armored Catfish Callichthys","armored-catfish"),("Ansorge's Neolebias","ansorges-neolebias"),("Malayan Leaf Fish Pristolepis","malayan-leaf-fish"),("African Long-Finned Tetra","african-long-finned-tetra"),("Knifefish Food Pellets",None),("Merry Widow Fish Food",None),
 ("False Rummynose Tetra","false-rummynose-tetra"),("Rummy Nose Tetra","rummy-nose-tetra"),("Bluefin Killifish Lucania goodei","bluefin-killifish"),("Schomburgk's Leaffish","schomburgks-leaffish"),("Rachow's Pyrrhulina","rachows-pyrrhulina"),("Cairns Rainbowfish","cairns-rainbowfish"),("Rhamphochromis Esox","rhamphochromis"),("Blunthead Cichlid Variabilichromis moorii","blunthead-cichlid"),("Debauwi Catfish Pareutropius","debauwi-catfish"),("Norman's Lampeye","normans-lampeye"),("Limnophila Aromatica Purple","limnophila-aromatica"),("Limnophila Sessiliflora","ANY"),("Lampeye Flake Food",None),

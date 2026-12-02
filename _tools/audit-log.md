@@ -424,3 +424,10 @@ NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
 - aspidoras: min tank 15 -> 20 gal (group of 6+). callochromis: size 4-6 -> 4-7 in; min tank 55 -> 75 gal. bigmouth-cichlid: min tank 150 -> 180 gal (14 in, rock-heavy). simochromis: size 6 -> 6-8 in. banded-knifefish: min tank 125 -> 180 gal (up to 24 in).
 - borneo-sucker-loach, thai-micro-crab, chalinochromis: ranges and scientific names checked, OK.
 Next up: care_data3.py from the entry after banded-knifefish.
+
+## 2026-12-02 (8 entries; care_data3.py: merry-widow-livebearer .. marbled-headstander)
+NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
+- armored-catfish: size 6-7 -> 6-8 in. malayan-leaf-fish: size 7-8 -> 7-9 in; min tank 75 -> 90 gal. african-long-finned-tetra: min tank 55 -> 75 gal (active school wants length).
+- merry-widow-livebearer, kubotai-rasbora, ansorges-neolebias, asian-redtail-catfish, marbled-headstander: ranges and scientific names checked, OK.
+- FLAG for Roger (CA legality unverified): South American lungfish (new today); Zamora catfish and sun catfish are likely fine.
+Next up: care_data3.py from the entry after marbled-headstander.
