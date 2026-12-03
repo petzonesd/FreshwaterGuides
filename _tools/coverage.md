@@ -1,7 +1,7 @@
 # Coverage: species Pet Zone sells that still lack a guide
 
 ## 2026-12-03 update
-Guides: 671 (+3: platinum hatchetfish, kilesa cichlid, Gunther's mouthbrooder; aliases celestial eye / pompom / tancho goldfish -> fancy goldfish). Genus scan (~350 genera, ~200 trade names): staples saturated; fewer than 10 added to avoid unverified padding. Petzonesd sitemap still unreachable unattended. Still missing (rare/uncertain): Hypoptopoma, saddle loach (Homaloptera), Balitora, Hara stone catfish, Hampala barb, Aphanius, Schizodon, Caenotropus, Cardiopharynx, Paretroplus. Held for Roger (CA status): eastern newt/mudminnow (native US species). Real photos: 4 of 671. data.json 618 KB raw (over 400 KB line).
+Guides: 671 (+3: platinum hatchetfish, kilesa cichlid, Gunther's mouthbrooder; aliases celestial eye / pompom / tancho goldfish -> fancy goldfish). Genus scan (~350 genera, ~200 trade names): staples saturated; fewer than 10 added to avoid unverified padding. Petzonesd sitemap still unreachable unattended. Still missing (rare/uncertain): Hypoptopoma, saddle loach (Homaloptera), Balitora, Hara stone catfish, Hampala barb, Aphanius, Schizodon, Caenotropus, Cardiopharynx, Paretroplus. Held for Roger (CA status): eastern newt/mudminnow (native US species). Real photos: 27 of 671. data.json 618 KB raw (over 400 KB line).
 
 ## 2026-11-30 update
 Guides: 663 (+1: forest halfbeak). Re-scanned ~140 staples, plants and cichlids against data.json: only copper tetra (naming unsure), Orange Sunset-type morph names and Aphanius remain, so no padding. Petzonesd sitemap still unreachable unattended. Real photos: 27 of 663. data.json 624 KB raw (over 400 KB line).
