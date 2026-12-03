@@ -229,11 +229,18 @@
     return wrap;
   }
 
+  function csvCell(v) { v = String(v == null ? '' : v); if (/^[=+\-@\t\r]/.test(v)) v = "'" + v; return /[",\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
+  function exportInvoicesCsv() {
+    var rows = [['Invoice', 'Client', 'Date', 'Due', 'Status', 'Paid date', 'Subtotal', 'Tax', 'Total']];
+    S.invoices.slice().sort(function (a, b) { return a.date < b.date ? -1 : 1; }).forEach(function (i) { var t = invTotals(i); rows.push([i.no, clientName(i.clientId), i.date, i.due || '', i.status, i.paidDate || '', t.sub.toFixed(2), t.tax.toFixed(2), t.total.toFixed(2)]); });
+    var csv = rows.map(function (r) { return r.map(csvCell).join(','); }).join('\r\n');
+    var a = h('a', { href: URL.createObjectURL(new Blob([csv], { type: 'text/csv' })), download: 'invoices-' + todayS() + '.csv' }); document.body.appendChild(a); a.click(); a.remove();
+  }
   // ---------- invoices ----------
   function invoices() {
     var wrap = h('div');
     if (ui.invId && by(S.invoices, ui.invId)) return invoiceForm(by(S.invoices, ui.invId));
-    wrap.appendChild(card('Invoices', [h('div', { class: 'sactions' }, [btn('+ New invoice', function () { if (!S.clients.length) { ui.msg = 'Add a client first.'; go('clients'); return; } var inv = newInvoice(ui.clientId || S.clients[0].id); ui.invId = inv.id; render(); }, 'primary')]),
+    wrap.appendChild(card('Invoices', [h('div', { class: 'sactions' }, [btn('+ New invoice', function () { if (!S.clients.length) { ui.msg = 'Add a client first.'; go('clients'); return; } var inv = newInvoice(ui.clientId || S.clients[0].id); ui.invId = inv.id; render(); }, 'primary'), btn('Export CSV', exportInvoicesCsv)]),
       S.invoices.length ? h('table', { class: 'stbl' }, [h('thead', null, [h('tr', null, ['No.', 'Client', 'Date', 'Total', 'Status', ''].map(function (x) { return h('th', { text: x }); }))]), h('tbody', null, S.invoices.slice().sort(function (a, b) { return a.date < b.date ? 1 : (a.date > b.date ? -1 : (a.no < b.no ? 1 : -1)); }).map(function (i) {
         var late = i.status === 'sent' && i.due && i.due < todayS();
         return h('tr', null, [h('td', { text: i.no }), h('td', { text: clientName(i.clientId) }), h('td', { text: fmt(i.date) }), h('td', { text: money(invTotals(i).total) }), h('td', { text: late ? 'overdue' : i.status, class: late ? 'late' : '' }), h('td', null, [btn('Open', function () { ui.invId = i.id; render(); }, 'small')])]);

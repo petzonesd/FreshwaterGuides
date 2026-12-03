@@ -431,3 +431,9 @@ NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
 - merry-widow-livebearer, kubotai-rasbora, ansorges-neolebias, asian-redtail-catfish, marbled-headstander: ranges and scientific names checked, OK.
 - FLAG for Roger (CA legality unverified): South American lungfish (new today); Zamora catfish and sun catfish are likely fine.
 Next up: care_data3.py from the entry after marbled-headstander.
+
+## 2026-12-03 (8 entries; care_data3.py: african-leaf-fish .. redhook-myleus)
+NOTE: no fetched care sources (WebSearch returns links only; WebFetch blocked unattended); checks from general hobby knowledge.
+- cyathopharynx: size 8-10 -> 8-12 in; min tank 125 -> 180 gal (long tank for a group). lethrinops: min tank 75 -> 90 gal (larger species). pfeffers-cichlid: size 5-6 -> 5-7 in. pearly-rasbora: min tank 15 -> 20 gal (group of 8+). redhook-myleus: min tank 150 -> 180 gal (text updated too).
+- african-leaf-fish, nanochromis, genyochromis-mento: ranges and scientific names checked, OK.
+Next up: care_data3.py from the entry after redhook-myleus (pearly-rasbora/redhook batch continues).

@@ -31,6 +31,12 @@ with sync_playwright() as p:
     exp_m=(d.month%12)+1
     chk(int(nxt.split('-')[1])==exp_m,f'recurring advanced one month {nxt}')
     chk(len(st['invoices'])==1,'invoice created')
+    # invoices CSV export
+    tab('Invoices')
+    if pg.locator('button:has-text("Back to list")').count(): pg.click('button:has-text("Back to list")')
+    with pg.expect_download() as dl: pg.click('button:has-text("Export CSV")')
+    csvt=open(dl.value.path()).read()
+    chk(csvt.startswith('Invoice,Client,Date') and 'Smith' in csvt and len(csvt.strip().splitlines())==2,'invoice csv export '+csvt[:80])
     # visit + share
     tab('Visit report');pg.click('button:has-text("Save only")');pg.wait_for_timeout(200)
     st=json.loads(pg.evaluate("localStorage.getItem('fwg-service-v1')"));chk(len(st['visits'])==1,'visit saved')
