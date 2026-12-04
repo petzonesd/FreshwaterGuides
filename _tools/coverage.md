@@ -1,5 +1,8 @@
 # Coverage: species Pet Zone sells that still lack a guide
 
+## 2026-12-04 update
+Guides: 674 (+3: banded dwarf cichlid, Hongslo's dwarf cichlid, water starwort). Genus scan (~600 genera, plants, inverts): staples saturated; only rare/uncertain remain (Hypoptopoma, Hemiodontichthys, Caenotropus, Hepsetus, Pimelodella, Pterodoras, Luciocephalus, Callichthys relatives). Held for Roger (CA legality unverified): Lanistes ovum snail (Ampullariidae); electric eel, walking catfish, stinging catfish (Clarias/Heteropneustes), wolf fish (Hoplias). Existing mystery snail guide uses Pomacea bridgesii/diffusa: CDFW restricts channeled apple snail (P. canaliculata); please confirm mystery snail status. Petzonesd sitemap unreachable unattended. Real photos: 27 of 674.
+
 ## 2026-12-03 update
 Guides: 671 (+3: platinum hatchetfish, kilesa cichlid, Gunther's mouthbrooder; aliases celestial eye / pompom / tancho goldfish -> fancy goldfish). Genus scan (~350 genera, ~200 trade names): staples saturated; fewer than 10 added to avoid unverified padding. Petzonesd sitemap still unreachable unattended. Still missing (rare/uncertain): Hypoptopoma, saddle loach (Homaloptera), Balitora, Hara stone catfish, Hampala barb, Aphanius, Schizodon, Caenotropus, Cardiopharynx, Paretroplus. Held for Roger (CA status): eastern newt/mudminnow (native US species). Real photos: 27 of 671. data.json 618 KB raw (over 400 KB line).
 

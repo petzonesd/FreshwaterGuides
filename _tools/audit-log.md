@@ -437,3 +437,9 @@ NOTE: no fetched care sources (WebSearch returns links only; WebFetch blocked un
 - cyathopharynx: size 8-10 -> 8-12 in; min tank 125 -> 180 gal (long tank for a group). lethrinops: min tank 75 -> 90 gal (larger species). pfeffers-cichlid: size 5-6 -> 5-7 in. pearly-rasbora: min tank 15 -> 20 gal (group of 8+). redhook-myleus: min tank 150 -> 180 gal (text updated too).
 - african-leaf-fish, nanochromis, genyochromis-mento: ranges and scientific names checked, OK.
 Next up: care_data3.py from the entry after redhook-myleus (pearly-rasbora/redhook batch continues).
+
+## 2026-12-04 (8 entries; care_data3.py: red-spotted-copeina .. striped-panchax)
+NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
+- red-spotted-copeina: size 3-4 -> 3-5 in; min tank 30 -> 40 gal (jumpy active group). mccullochs-rainbowfish: min tank 30 -> 40 gal (school wants length). black-line-tetra: min tank 15 -> 20 gal (group of 8+). tiger-botia: size 8-10 -> 8-12 in; min tank 75 -> 90 gal (text updated). striped-panchax: min tank 20 -> 30 gal (4-in jumper wants length).
+- red-breasted-acara, bengal-loach, congo-puffer: ranges and scientific names checked, OK.
+Next up: care_data3.py from the entry after striped-panchax (filament-barb).
