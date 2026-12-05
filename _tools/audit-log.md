@@ -443,3 +443,9 @@ NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
 - red-spotted-copeina: size 3-4 -> 3-5 in; min tank 30 -> 40 gal (jumpy active group). mccullochs-rainbowfish: min tank 30 -> 40 gal (school wants length). black-line-tetra: min tank 15 -> 20 gal (group of 8+). tiger-botia: size 8-10 -> 8-12 in; min tank 75 -> 90 gal (text updated). striped-panchax: min tank 20 -> 30 gal (4-in jumper wants length).
 - red-breasted-acara, bengal-loach, congo-puffer: ranges and scientific names checked, OK.
 Next up: care_data3.py from the entry after striped-panchax (filament-barb).
+
+## 2026-12-05 (8 entries; care_data3.py: filament-barb .. wine-red-betta)
+NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
+- filament-barb: min tank 55 -> 75 gal (6-in active school). altum-angelfish: temp 79-86 -> 80-86 F; min tank 90 -> 125 gal (24-in height, group). zebra-lamprologus: size 2 -> 2-2.5 in; min tank 10 -> 15 gal (colony). eyespot-kribensis: size 3-3.5 -> 3-4 in.
+- borellii-dwarf-cichlid, agassizi-dwarf-cichlid, panda-dwarf-cichlid, wine-red-betta: ranges and scientific names checked, OK.
+Next up: the entry after wine-red-betta in the merged list.

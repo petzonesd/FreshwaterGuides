@@ -1,5 +1,8 @@
 # Coverage: species Pet Zone sells that still lack a guide
 
+## 2026-12-05 update
+Guides: 674 (+0). Re-scanned ~400 plant, invert, fish and cichlid names against data.json: only rare/uncertain or restricted names remain (Aphanius, Hampala, Balitora, Hypoptopoma, Pollimyrus, Ompok; held for Roger: orange dwarf crayfish CPO (CA crayfish rules), parrot feather (CA noxious weed), piranha, axolotl, pacman frog). No padding. Petzonesd sitemap unreachable unattended. Real photos: 27 of 674. data.json 636 KB raw (over 400 KB line; ~135 KB gzip).
+
 ## 2026-12-04 update
 Guides: 674 (+3: banded dwarf cichlid, Hongslo's dwarf cichlid, water starwort). Genus scan (~600 genera, plants, inverts): staples saturated; only rare/uncertain remain (Hypoptopoma, Hemiodontichthys, Caenotropus, Hepsetus, Pimelodella, Pterodoras, Luciocephalus, Callichthys relatives). Held for Roger (CA legality unverified): Lanistes ovum snail (Ampullariidae); electric eel, walking catfish, stinging catfish (Clarias/Heteropneustes), wolf fish (Hoplias). Existing mystery snail guide uses Pomacea bridgesii/diffusa: CDFW restricts channeled apple snail (P. canaliculata); please confirm mystery snail status. Petzonesd sitemap unreachable unattended. Real photos: 27 of 674.
 
