@@ -82,7 +82,7 @@ for fp in files:
             warnings.append(f"{rel}: title {tlen} chars (>65): {t.group(1)}")
 
     # sitemap presence for guide/content pages (skip labels, which is a tool, not content)
-    if "/guides/" in rel or "/fish/" in rel or "/aquascaping/" in rel or "/shrimp/" in rel or "/san-diego/" in rel or rel == "glossary/index.html" or rel == "index.html":
+    if rel.startswith("guides/") or rel.startswith("fish/") or rel.startswith("aquascaping/") or rel.startswith("shrimp/") or rel.startswith("san-diego/") or rel == "glossary/index.html" or rel == "index.html":
         url_path = "/" + os.path.dirname(rel) + "/" if os.path.basename(rel) == "index.html" and os.path.dirname(rel) else ("/" if rel == "index.html" else "/" + rel)
         if rel == "index.html":
             url_path = "/"
