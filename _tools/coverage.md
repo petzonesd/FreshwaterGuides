@@ -1,5 +1,8 @@
 # Coverage: species Pet Zone sells that still lack a guide
 
+## 2026-12-06 update
+Guides: 680 (+6: Rabaut's, Schwartz's, Burgess' and tailspot corys; hump-backed limia; leopard frog pleco L134; aliases for Aponogeton species, Echinodorus Rubin). Genus scan (~900 names) shows staples saturated. Held for Roger (CA status unverified): sturgeon/sterlet (Acipenser), snakeheads, sticklebacks and sculpins (native), topmouth gudgeon (invasive, never). Still missing (rare): Hemiodontichthys, Harttia, Chiloglanis, Leptobotia, Homaloptera, Balitora, Austrolebias. Petzonesd sitemap unreachable unattended. Real photos: 27 of 680. data.json 643 KB raw (over 400 KB line).
+
 ## 2026-12-05 update
 Guides: 674 (+0). Re-scanned ~400 plant, invert, fish and cichlid names against data.json: only rare/uncertain or restricted names remain (Aphanius, Hampala, Balitora, Hypoptopoma, Pollimyrus, Ompok; held for Roger: orange dwarf crayfish CPO (CA crayfish rules), parrot feather (CA noxious weed), piranha, axolotl, pacman frog). No padding. Petzonesd sitemap unreachable unattended. Real photos: 27 of 674. data.json 636 KB raw (over 400 KB line; ~135 KB gzip).
 

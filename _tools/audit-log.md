@@ -449,3 +449,9 @@ NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
 - filament-barb: min tank 55 -> 75 gal (6-in active school). altum-angelfish: temp 79-86 -> 80-86 F; min tank 90 -> 125 gal (24-in height, group). zebra-lamprologus: size 2 -> 2-2.5 in; min tank 10 -> 15 gal (colony). eyespot-kribensis: size 3-3.5 -> 3-4 in.
 - borellii-dwarf-cichlid, agassizi-dwarf-cichlid, panda-dwarf-cichlid, wine-red-betta: ranges and scientific names checked, OK.
 Next up: the entry after wine-red-betta in the merged list.
+
+## 2026-12-06 (8 entries; care_data3.py: spike-tailed-paradisefish .. popondetta-rainbowfish)
+NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
+- dwarf-pencilfish: size 1.25 -> 1.25-1.5 in; min tank 10 -> 15 gal (group of 8+). orange-bushfish: size 2.5-3 -> 2-2.5 in. tequila-splitfin: min tank 20 -> 30 gal (group, more females).
+- spike-tailed-paradisefish, water-pimpernel, three-lined-pencilfish, whitei-splitfin, popondetta-rainbowfish: ranges and scientific names checked, OK.
+Next up: care_data3.py from the entry after popondetta-rainbowfish.
