@@ -455,3 +455,9 @@ NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
 - dwarf-pencilfish: size 1.25 -> 1.25-1.5 in; min tank 10 -> 15 gal (group of 8+). orange-bushfish: size 2.5-3 -> 2-2.5 in. tequila-splitfin: min tank 20 -> 30 gal (group, more females).
 - spike-tailed-paradisefish, water-pimpernel, three-lined-pencilfish, whitei-splitfin, popondetta-rainbowfish: ranges and scientific names checked, OK.
 Next up: care_data3.py from the entry after popondetta-rainbowfish.
+
+## 2026-12-07 (8 entries; care_data3.py: eyespot-rasbora .. candy-cichlid)
+NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
+- eyespot-rasbora: min tank 15 -> 20 gal (group of 8+). zamora-woodcat: min tank 30 -> 40 gal (group). barred-splitfin: min tank 30 -> 40 gal (4-5 in group, males chase). empire-gudgeon: min tank 30 -> 40 gal (territorial, 4-6 in). bay-snook: size 14-20 -> 16-24 in; min tank 180 -> 240 gal.
+- channoides-betta, ten-spotted-livebearer, candy-cichlid: ranges and scientific names checked, OK.
+Next up: care_data3.py from atukorali-rasbora.
