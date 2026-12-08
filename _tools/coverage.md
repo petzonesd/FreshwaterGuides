@@ -1,5 +1,8 @@
 # Coverage: species Pet Zone sells that still lack a guide
 
+## 2026-12-08 update
+Guides: 684 (+0; staples saturated, no padding). Petzonesd sitemap still unreachable unattended. Real photos: 27 of 684 (657 lack one). data.json still over the 400 KB line. Note: a shallow clone makes build_care.py stamp wrong datePublished; always `git fetch --unshallow` first.
+
 ## 2026-12-06 update
 Guides: 680 (+6: Rabaut's, Schwartz's, Burgess' and tailspot corys; hump-backed limia; leopard frog pleco L134; aliases for Aponogeton species, Echinodorus Rubin). Genus scan (~900 names) shows staples saturated. Held for Roger (CA status unverified): sturgeon/sterlet (Acipenser), snakeheads, sticklebacks and sculpins (native), topmouth gudgeon (invasive, never). Still missing (rare): Hemiodontichthys, Harttia, Chiloglanis, Leptobotia, Homaloptera, Balitora, Austrolebias. Petzonesd sitemap unreachable unattended. Real photos: 27 of 680. data.json 643 KB raw (over 400 KB line).
 
