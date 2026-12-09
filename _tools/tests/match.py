@@ -3,6 +3,7 @@ import sys;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from common import *
 # (title, expected slug or None) -- expected None means must NOT match anything (supply) ; 'ANY' means unmatched or the slug ok
 CASES=[
+("Phoenix Rasbora Boraras merah","phoenix-rasbora"),("Brown Hoplo Catfish","brown-hoplo"),("Hoplo Catfish Food Wafers",None),("Salvinia minima","salvinia"),
 ("Pikehead Crocodile Fish","pikehead"),("Pikehead Food Pellets",None),("Negodagua Tetra Hyphessobrycon Negodagua","negodagua-tetra"),("Java Loach","javanese-loach"),("Java Loach Food Wafers",None),("Penthorum Sedoides","penthorum-sedoides"),("Penthorum Plant Fertilizer",None),("Babaulti Green Shrimp","caridina-shrimp"),("Red Pinto Shrimp","caridina-shrimp"),("Shrimp Food Pinto Mix",None),("Irisdescent Shark Catfish","iridescent-shark"),("Orange Lily Bulb","dwarf-water-lily"),("Kyathit Orange Fin Danio","kyathit-danio"),("Microsorum Pteropus Narrow Mini","java-fern-varieties"),
 ("Zamora Catfish Merodontotus tigrinus","zamora-catfish"),
 ("Flagtail Prochilodus Small","flagtail-prochilodus"),

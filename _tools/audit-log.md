@@ -467,3 +467,9 @@ NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
 - atukorali-rasbora: min tank 10 -> 15 gal (group of 8+). indian-carplet: size 2.5-3 -> 2.5-3.5 in; min tank 20 -> 30 gal (active school). tanganyika-killifish: min tank 55 -> 75 gal (fast school, long tank). golden-dwarf-barb: min tank 15 -> 20 gal (group of 8+).
 - butterfly-pleco, mangrove-killifish, black-morpho-tetra, rainbow-tetra: ranges and scientific names checked, OK.
 Next up: care_data3.py from tanganyika-dwarf-catfish.
+
+## 2026-12-09 (8 entries; care_data3.py: tanganyika-dwarf-catfish .. coffee-bean-tetra)
+NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
+- pygmy-swordtail: min tank 10 -> 15 gal (group, text updated). demon-eartheater: min tank 75 -> 90 gal (adult 8-10 in, group, footprint). twospot-rasbora: min tank 55 -> 75 gal (active 6-in school; tip text updated). coffee-bean-tetra: min tank 10 -> 15 gal (group of 8+).
+- tanganyika-dwarf-catfish, freshwater-needlefish, yucatan-sailfin-molly, grass-tetra: ranges and scientific names checked, OK.
+Next up: the entry after coffee-bean-tetra (sierra-leone-dwarf-tetra).

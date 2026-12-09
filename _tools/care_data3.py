@@ -1546,8 +1546,8 @@ MORE_PLANTS += [
 
 # Batch 2026-11-17
 MORE_ANIMALS += [
- A("pygmy-swordtail","Pygmy Swordtail","Xiphophorus pygmaeus","fish","Poeciliidae","Rio Panuco basin, eastern Mexico","1.25-1.75 in",(68,78),(7.0,8.2),10,"Peaceful, active","Groups with more females than males","Mid to upper","Beginner","Omnivore: micro pellets, flakes, baby brine shrimp, small frozen foods","2-3 years",
-  "A tiny livebearer with a pale body, a dark side stripe and, on males, a short yellow sword. It is far smaller than the common swordtail, fits a 10 gallon tank, and breeds readily, so plan for fry.",
+ A("pygmy-swordtail","Pygmy Swordtail","Xiphophorus pygmaeus","fish","Poeciliidae","Rio Panuco basin, eastern Mexico","1.25-1.75 in",(68,78),(7.0,8.2),15,"Peaceful, active","Groups with more females than males","Mid to upper","Beginner","Omnivore: micro pellets, flakes, baby brine shrimp, small frozen foods","2-3 years",
+  "A tiny livebearer with a pale body, a dark side stripe and, on males, a short yellow sword. It is far smaller than the common swordtail, suits a 15 gallon tank for a small group, and breeds readily, so plan for fry.",
   ["Keep more females than males so males do not harass them.","Do not use the common swordtail tank size or tankmates; this one is tiny.","Hard, slightly alkaline water suits it; use a lid."],aka=["pygmy swordtails","dwarf swordtail","xiphophorus pygmaeus","pygmaeus swordtail"]),
  A("yucatan-sailfin-molly","Yucatan Sailfin Molly","Poecilia velifera","fish","Poeciliidae","Yucatan Peninsula, Mexico","4-6 in",(75,82),(7.5,8.5),55,"Peaceful, males squabble and chase females","Groups with more females than males","Mid to upper","Intermediate","Omnivore: spirulina flakes, algae wafers, blanched vegetables, frozen foods","3-5 years",
   "A larger, tall-finned molly that does best in hard, alkaline water with a little aquarium salt and plenty of vegetable food. Males can reach about 5 to 6 inches with a big sail, so it needs a roomier tank than ordinary mollies.",
@@ -1569,13 +1569,13 @@ ALIAS_INTO.setdefault("crayfish", []).extend(["freshwater crawfish"])
 
 # Batch 2026-11-19
 MORE_ANIMALS += [
- A("demon-eartheater","Demon Eartheater","Satanoperca jurupari","fish","Cichlidae","Amazon, Orinoco and Guianas drainages, South America","8-10 in",(76,84),(5.0,7.0),75,"Peaceful to semi-aggressive; may eat tiny fish","Small group or pair","Bottom to mid","Intermediate","Omnivore: sinking cichlid pellets, frozen foods, small live foods","8-10 years",
+ A("demon-eartheater","Demon Eartheater","Satanoperca jurupari","fish","Cichlidae","Amazon, Orinoco and Guianas drainages, South America","8-10 in",(76,84),(5.0,7.0),90,"Peaceful to semi-aggressive; may eat tiny fish","Small group or pair","Bottom to mid","Intermediate","Omnivore: sinking cichlid pellets, frozen foods, small live foods","8-10 years",
   "A calm, sand-sifting cichlid with a bar-and-spot pattern and a gold-flecked, silvery body. It needs fine sand, a roomy tank and soft, clean water with regular large water changes; sharp gravel and poor water quickly damage its mouth and health.",
   ["Use fine, smooth sand so it can sift without injury.","Do not keep with fish small enough to swallow; give it room and calm tankmates.","Use frequent water changes; it is sensitive to dirty water."],aka=["demon eartheaters","jurupari eartheater","satanoperca jurupari","satanoperca","demon earth eater"]),
- A("twospot-rasbora","Twospot Rasbora","Rasbora elegans","fish","Danionidae","Malay Peninsula, Sumatra and Borneo","5-7 in",(72,80),(5.5,7.5),55,"Peaceful, active, may eat tiny shrimp and fry","Schooling, keep 6+","Mid to upper","Intermediate","Omnivore: pellets, flakes, frozen foods","5-7 years",
+ A("twospot-rasbora","Twospot Rasbora","Rasbora elegans","fish","Danionidae","Malay Peninsula, Sumatra and Borneo","5-7 in",(72,80),(5.5,7.5),75,"Peaceful, active, may eat tiny shrimp and fry","Schooling, keep 6+","Mid to upper","Intermediate","Omnivore: pellets, flakes, frozen foods","5-7 years",
   "A large, elegant rasbora with a silver-gold body and two black spots on the side. It outgrows most rasbora tanks, so give it a long aquarium and mid-sized, peaceful tankmates; small fry and tiny shrimp may be eaten.",
-  ["Plan on a 55 gallon or longer tank; it is much larger than other rasboras.","Keep six or more.","Use a lid; it jumps."],aka=["twospot rasbora","two spot rasbora","two-spot rasbora","elegant rasbora","rasbora elegans","twospot rasbora elegans","big spot rasbora"]),
- A("coffee-bean-tetra","Coffee Bean Tetra","Hyphessobrycon takasei","fish","Characidae","Rio Negro basin and nearby streams, Brazil","1.5 in",(72,82),(5.5,7.5),10,"Peaceful, shy","Schooling, keep 8+","Mid","Beginner","Omnivore: micro pellets, crushed flakes, baby brine shrimp, small frozen foods","3-4 years",
+  ["Plan on a 75 gallon or longer tank; it is much larger than other rasboras.","Keep six or more.","Use a lid; it jumps."],aka=["twospot rasbora","two spot rasbora","two-spot rasbora","elegant rasbora","rasbora elegans","twospot rasbora elegans","big spot rasbora"]),
+ A("coffee-bean-tetra","Coffee Bean Tetra","Hyphessobrycon takasei","fish","Characidae","Rio Negro basin and nearby streams, Brazil","1.5 in",(72,82),(5.5,7.5),15,"Peaceful, shy","Schooling, keep 8+","Mid","Beginner","Omnivore: micro pellets, crushed flakes, baby brine shrimp, small frozen foods","3-4 years",
   "A small, peaceful tetra with a chocolate-brown body and a gold-trimmed dark patch, named for its coffee-bean look. It does best in a planted tank with floating plants and gentle tankmates, and gets bolder in a group.",
   ["Keep eight or more.","Pair with small, calm fish.","Floating plants and dim light bring out its color."],aka=["coffee bean tetra","coffee bean tetras","coffeebean tetra","hyphessobrycon takasei","hyphessobrycon takasei coffee bean","brown tetra takasei"]),
 ]
@@ -1725,3 +1725,18 @@ ALIAS_INTO["java-fern-varieties"] = ALIAS_INTO.get("java-fern-varieties", []) + 
 ALIAS_INTO["lindernia-rotundifolia"] = ALIAS_INTO.get("lindernia-rotundifolia", []) + ["lindenia rotondifolia"]
 ALIAS_INTO["dwarf-water-lily"] = ALIAS_INTO.get("dwarf-water-lily", []) + ["orange lily bulb","red lily bulb","white lily bulb","yellow lily bulb"]
 ALIAS_INTO["kyathit-danio"] = ALIAS_INTO.get("kyathit-danio", []) + ["kyathit orange fin danio","orange fin danio","orangefin danio"]
+
+# ---- Batch 2026-12-09 (saturated catalog: only well-known gaps; accuracy first) ----
+MORE_ANIMALS += [
+ A("phoenix-rasbora","Phoenix Rasbora","Boraras merah","fish","Cyprinidae","Southwestern Borneo, Indonesia","0.8-1 in",(73,82),(5.0,7.0),10,"Peaceful, shy","Schooling, keep 8+","Mid to upper","Intermediate","Micro pellets, crushed flakes, baby brine shrimp, small frozen foods","3-4 years",
+  "A tiny red-orange rasbora with a dark blotch near the middle of the body. It is a very small cousin of the chili rasbora and suits a quiet, planted nano tank with soft-ish, clean water and gentle tankmates only.",
+  ["Keep a group of eight or more.","Use only tiny, calm tankmates; most community fish will outcompete it.","Floating plants and tannin-stained water help it color up."],aka=["phoenix rasboras","boraras merah","crimson dwarf rasbora","merah rasbora"]),
+ A("brown-hoplo","Brown Hoplo Catfish","Hoplosternum littorale","fish","Callichthyidae","Northern South America east of the Andes, including Trinidad","6-8 in",(72,82),(6.0,7.5),55,"Peaceful but bulky; may eat very small fish","Groups of 3+ or single","Bottom","Intermediate","Omnivore: sinking pellets and wafers, frozen foods, worms","8-10+ years",
+  "A sturdy armored catfish much larger than a corydoras. It scavenges along the bottom, tolerates a wide range of water, and the male builds a bubble nest at the surface when ready to breed. Give it a long tank, soft sand and sturdy plants or driftwood.",
+  ["Use soft sand; it roots around for food.","Do not house with tiny fish such as nano tetras.","Provide caves and a tight lid; adults are strong and active at night."],aka=["brown hoplo","hoplo catfish","atlantic hoplo","hoplosternum littorale","brown hoplo catfish"]),
+]
+ALIAS_INTO["bacopa-caroliniana"] = ALIAS_INTO.get("bacopa-caroliniana", []) + ["bacopa australis"]
+ALIAS_INTO["salvinia"] = ALIAS_INTO.get("salvinia", []) + ["salvinia minima"]
+ALIAS_INTO["water-sprite"] = ALIAS_INTO.get("water-sprite", []) + ["ceratopteris cornuta"]
+ALIAS_INTO["java-moss"] = ALIAS_INTO.get("java-moss", []) + ["vesicularia dubyana"]
+ALIAS_INTO["marsilea"] = ALIAS_INTO.get("marsilea", []) + ["marsilea drummondii","marsilea quadrifolia"]

@@ -108,6 +108,7 @@
           h('td', null, [btn('Done today', function () { d.task.last = t0; save(); render(); })])]);
       }))])] : [h('p', { text: S.tanks.length ? 'Nothing due. Nice work.' : 'Add a client and a tank, then give the tank maintenance tasks. They will show up here.' })]));
     var rec = recurringDue();
+    wrap.appendChild(card('Calendar', [h('p', { class: 'smuted', text: 'Download your tank maintenance schedule as a calendar file (.ics) for Google, Apple or Outlook calendar. Each task repeats on its interval. Re-export after you change tasks.' }), btn('Download reminders (.ics)', exportRemindersIcs)]));
     wrap.appendChild(card('Recurring invoices ready (' + rec.length + ')', rec.length ? rec.map(function (c) {
       return h('div', { class: 'srow' }, [h('span', { text: c.name + ': ' + (c.rec.desc || 'Monthly service') + ' ' + money(Number(c.rec.amount) || 0) + ' (was due ' + fmt(c.rec.next) + ')' }),
         btn('Create invoice', function () {
@@ -229,6 +230,22 @@
     return wrap;
   }
 
+  function icsText(v) { return String(v == null ? '' : v).replace(/\\/g, '\\\\').replace(/[;,]/g, function (m) { return '\\' + m; }).replace(/\r?\n/g, '\\n'); }
+  function exportRemindersIcs() {
+    var L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Freshwater Guides//Service toolkit//EN', 'CALSCALE:GREGORIAN'], t0 = todayS(), n = 0, stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
+    S.tanks.forEach(function (t) { (t.tasks || []).forEach(function (k) {
+      if (!k.every || !k.name) return;
+      var start = k.last ? addDays(k.last, Number(k.every)) : t0; if (start < t0) start = t0;
+      var end = addDays(start, 1);
+      L.push('BEGIN:VEVENT', 'UID:' + (k.id || uid()) + '-' + t.id + '@freshwaterguides.com', 'DTSTAMP:' + stamp,
+        'DTSTART;VALUE=DATE:' + start.replace(/-/g, ''), 'DTEND;VALUE=DATE:' + end.replace(/-/g, ''),
+        'RRULE:FREQ=DAILY;INTERVAL=' + Math.max(1, Math.floor(Number(k.every))),
+        'SUMMARY:' + icsText(k.name + ': ' + clientName(t.clientId) + ' / ' + t.name), 'END:VEVENT'); n++;
+    }); });
+    L.push('END:VCALENDAR');
+    if (!n) { ui.msg = 'No maintenance tasks with a repeat interval to export.'; render(); return; }
+    var a = h('a', { href: URL.createObjectURL(new Blob([L.join('\r\n')], { type: 'text/calendar' })), download: 'maintenance-reminders-' + t0 + '.ics' }); document.body.appendChild(a); a.click(); a.remove();
+  }
   function csvCell(v) { v = String(v == null ? '' : v); if (/^[=+\-@\t\r]/.test(v)) v = "'" + v; return /[",\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
   function exportInvoicesCsv() {
     var rows = [['Invoice', 'Client', 'Date', 'Due', 'Status', 'Paid date', 'Subtotal', 'Tax', 'Total']];

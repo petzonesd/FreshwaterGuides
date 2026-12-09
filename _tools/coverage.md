@@ -1,5 +1,8 @@
 # Coverage: species Pet Zone sells that still lack a guide
 
+## 2026-12-09 update
+Guides: 686 (+2: phoenix rasbora Boraras merah, brown hoplo Hoplosternum littorale; aliases: bacopa australis, salvinia minima, ceratopteris cornuta, vesicularia dubyana, marsilea drummondii/quadrifolia). Re-scanned ~700 genus/common names: staples saturated; remaining gaps are rare (Hypoptopoma, Chiloglanis, Hemiodontichthys, Leiarius, Pterodoras, Trematocara etc.) or CA-risky/noxious (water spinach/Ipomoea, Gymnocoronis, water chestnut/Trapa, snakeheads, Hoplias). Petzonesd sitemap unreachable unattended. Real photos: 27 of 686 (659 lack one). data.json 649 KB raw (over 400 KB line).
+
 ## 2026-12-08 update
 Guides: 684 (+0; staples saturated, no padding). Petzonesd sitemap still unreachable unattended. Real photos: 27 of 684 (657 lack one). data.json still over the 400 KB line. Note: a shallow clone makes build_care.py stamp wrong datePublished; always `git fetch --unshallow` first.
 
