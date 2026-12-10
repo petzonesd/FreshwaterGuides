@@ -1,5 +1,8 @@
 # Coverage: species Pet Zone sells that still lack a guide
 
+## 2026-12-10 update
+Guides: 689 (+3: dwarf danionella Danionella cerebrum, copper tetra Hasemania melanura, Harttia catfish; alias lace java fern). Re-scanned ~190 genera and ~250 trade names: staples saturated. Held for Roger (CA legality unverified): Azolla/mosquito fern (A. pinnata is a federal noxious weed), gars (Lepisosteus), snakeheads, piranha. Still missing (rare/uncertain): Hypoptopoma, Chiloglanis, Austrolebias, Aphanius, Leptobotia, Homaloptera, Balitora. Petzonesd sitemap unreachable unattended. Real photos: 27 of 689 (662 lack one). data.json ~655 KB raw (over 400 KB line).
+
 ## 2026-12-09 update
 Guides: 686 (+2: phoenix rasbora Boraras merah, brown hoplo Hoplosternum littorale; aliases: bacopa australis, salvinia minima, ceratopteris cornuta, vesicularia dubyana, marsilea drummondii/quadrifolia). Re-scanned ~700 genus/common names: staples saturated; remaining gaps are rare (Hypoptopoma, Chiloglanis, Hemiodontichthys, Leiarius, Pterodoras, Trematocara etc.) or CA-risky/noxious (water spinach/Ipomoea, Gymnocoronis, water chestnut/Trapa, snakeheads, Hoplias). Petzonesd sitemap unreachable unattended. Real photos: 27 of 686 (659 lack one). data.json 649 KB raw (over 400 KB line).
 
