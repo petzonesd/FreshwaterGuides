@@ -479,3 +479,9 @@ NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
 - giraffe-catfish: size 12-20 -> 18-24 in; min tank 150 -> 300 gal (adults ~2 ft, long floor space; tip updated). krausii-cichlid: min tank 125 -> 180 gal (12-in pair). cyathochromis-obliquidens: min tank 55 -> 75 gal (male plus several 5-6 in females).
 - sierra-leone-dwarf-tetra, golden-pencilfish, spotted-raphael, swordtail-characin, ripsaw-catfish: ranges and scientific names checked, OK.
 Next up: care_data3.py from the entry after cyathochromis-obliquidens (zigzag-eel).
+
+## 2026-12-11 (8 entries; care_data3.py: zigzag-eel .. south-american-lungfish)
+NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
+- flagtail-prochilodus: min tank 180 -> 300 gal (school of 5+, 12-16 in adults, long tank). sun-catfish: size 10-14 -> 12-16 in; min tank 125 -> 150 gal (adults approach 16-18 in).
+- zigzag-eel, porthole-livebearer, brown-pencilfish, zamora-catfish, garra-rufa, south-american-lungfish: ranges and scientific names checked, OK.
+Next up: the entry after south-american-lungfish in care_data3.py.
