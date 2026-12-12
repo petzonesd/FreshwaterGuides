@@ -1,5 +1,8 @@
 # Coverage: species Pet Zone sells that still lack a guide
 
+## 2026-12-12 update
+Guides: 697 (+1: dwarf synodontis Microsynodontis batesii). Re-scanned ~330 genus names against data.json: staples saturated; remaining gaps rare (Hypoptopoma, Chiloglanis, Austrolebias, Aphanius, Homaloptera, Balitora, Leptobotia, Pimelodella, Hemisynodontis, Rachoviscus). Petzonesd sitemap unreachable unattended. Real photos: 27 of 697 (670 lack one). data.json ~660 KB raw (over 400 KB line). Competitor search: only generic app-store results (TankSync, TankLab aquarium apps) surfaced; nothing new on TankBud.
+
 ## 2026-12-10 update
 Guides: 689 (+3: dwarf danionella Danionella cerebrum, copper tetra Hasemania melanura, Harttia catfish; alias lace java fern). Re-scanned ~190 genera and ~250 trade names: staples saturated. Held for Roger (CA legality unverified): Azolla/mosquito fern (A. pinnata is a federal noxious weed), gars (Lepisosteus), snakeheads, piranha. Still missing (rare/uncertain): Hypoptopoma, Chiloglanis, Austrolebias, Aphanius, Leptobotia, Homaloptera, Balitora. Petzonesd sitemap unreachable unattended. Real photos: 27 of 689 (662 lack one). data.json ~655 KB raw (over 400 KB line).
 

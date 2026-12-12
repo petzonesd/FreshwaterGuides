@@ -1681,13 +1681,13 @@ MORE_ANIMALS += [
  A("rabauts-cory","Rabaut's Cory","Corydoras rabauti","fish","Callichthyidae","Upper Amazon basin, South America","2-2.5 in",(72,79),(6.0,7.5),20,"Peaceful","Groups of 6+","Bottom","Beginner","Omnivore: sinking pellets and wafers, frozen foods, live worms","5-8 years",
   "A small, striped armored catfish that spends its day sifting sand for food. Cory names are often mixed up in the trade, so treat the exact species as a best match and keep care the same as other small corydoras: a group, soft substrate and clean water.",
   ["Keep six or more together.","Use sand or smooth fine gravel so the barbels stay healthy.","Feed sinking foods after lights-out too."],aka=["rabauti cory","rabaut cory","rabauts cory","corydoras rabauti","rabauti corydoras"]),
- A("schwartzs-cory","Schwartz's Cory","Corydoras schwartzi","fish","Callichthyidae","Rio Purus region, Brazil, South America","2.5-3 in",(72,79),(6.0,7.5),20,"Peaceful","Groups of 6+","Bottom","Beginner","Omnivore: sinking pellets and wafers, frozen foods, live worms","5-8 years",
+ A("schwartzs-cory","Schwartz's Cory","Corydoras schwartzi","fish","Callichthyidae","Rio Purus region, Brazil, South America","2-2.5 in",(72,79),(6.0,7.5),20,"Peaceful","Groups of 6+","Bottom","Beginner","Omnivore: sinking pellets and wafers, frozen foods, live worms","5-8 years",
   "A peaceful corydoras with a dark, speckled pattern and a dark patch near the head. It is often sold under trade names and mixed with look-alike species, so treat the exact ID as a best match. Care matches other small corydoras.",
   ["Keep six or more together.","Soft sand is best for the barbels.","Add after the tank is cycled; they dislike unstable water."],aka=["schwartz cory","schwartzs cory","schwartz's cory","corydoras schwartzi","schwartzi cory","schwartzi corydoras"]),
  A("burgess-cory","Burgess' Cory","Corydoras burgessi","fish","Callichthyidae","Amazon basin, South America","2.5-3 in",(72,79),(6.0,7.5),20,"Peaceful","Groups of 6+","Bottom","Beginner","Omnivore: sinking pellets and wafers, frozen foods, live worms","5-8 years",
   "A dark-bodied corydoras with pale speckling. Like many corys it is sometimes sold under trade names, so the exact species can vary. It does best in a group on soft sand with gentle tankmates.",
   ["Keep six or more together.","Use soft sand or smooth fine gravel.","Do not house with large, boisterous fish."],aka=["burgess cory","burgess' cory","burgessi cory","corydoras burgessi","burgessi corydoras","black cory burgessi"]),
- A("tailspot-cory","Tailspot Cory","Corydoras caudimaculatus","fish","Callichthyidae","Upper Amazon basin, South America","2-2.5 in",(72,79),(6.0,7.5),20,"Peaceful","Groups of 6+","Bottom","Beginner","Omnivore: sinking pellets and wafers, frozen foods, live worms","5-8 years",
+ A("tailspot-cory","Tailspot Cory","Corydoras caudimaculatus","fish","Callichthyidae","Rio Guapore (Madeira basin), Brazil and Bolivia","2-2.5 in",(72,79),(6.0,7.5),20,"Peaceful","Groups of 6+","Bottom","Beginner","Omnivore: sinking pellets and wafers, frozen foods, live worms","5-8 years",
   "A small corydoras with a dark spot at the base of the tail. It is peaceful and does best in a group of its own kind in a tank with soft substrate and gentle flow.",
   ["Keep six or more together.","Use soft sand and rounded gravel.","Check the exact species when buying; look-alikes are common."],aka=["tail spot cory","tailspot corydoras","corydoras caudimaculatus","caudimaculatus cory","tailspot cory"]),
  A("humpbacked-limia","Hump-Backed Limia","Limia nigrofasciata","fish","Poeciliidae","Haiti, Caribbean","2.5-3.5 in",(72,80),(7.0,8.5),20,"Peaceful, males can chase females","Groups with more females than males","Mid to upper","Beginner","Omnivore: flakes, small pellets, spirulina, frozen foods, algae","3-4 years",
@@ -1784,3 +1784,10 @@ ALIAS_INTO.setdefault("water-lettuce", []).extend(["dwarf water lettuce"])
 ALIAS_INTO.setdefault("bolbitis", []).extend(["congo fern","congo water fern"])
 ALIAS_INTO.setdefault("nothobranchius-killifish", []).extend(["bluefin notho","nothobranchius rachovii","rachovii killifish"])
 ALIAS_INTO.setdefault("denison-barb", []).extend(["redline torpedo barb","red line torpedo barb","redline torpedo"])
+
+# ---- Batch 2026-12-12 (saturated catalog: one well-known gap; accuracy first) ----
+MORE_ANIMALS += [
+ A("dwarf-synodontis","Dwarf Synodontis","Microsynodontis batesii","fish","Mochokidae","Congo basin, Central Africa","2.5-3.5 in",(72,79),(6.0,7.5),20,"Peaceful, shy","Small groups of 3+ if space allows","Bottom (caves and wood)","Intermediate","Omnivore: sinking pellets and wafers, frozen bloodworms and brine shrimp, blanched vegetables","5-8 years",
+  "A small, shy African squeaker catfish, far smaller than the usual Synodontis species. It spends the day in caves and crevices and comes out at dusk. It suits a calm tank with soft sand, rock and wood caves and gentle tankmates, and needs clean, well-oxygenated water.",
+  ["Provide several caves, one per fish, with rock or wood hides.","Feed sinking food after lights-out so it is not outcompeted.","Do not mix with boisterous or large tankmates; keep water clean and stable."],aka=["dwarf synodontis","microsynodontis batesii","microsynodontis","bates dwarf synodontis","batesii catfish"]),
+]

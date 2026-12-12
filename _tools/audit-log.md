@@ -485,3 +485,9 @@ NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
 - flagtail-prochilodus: min tank 180 -> 300 gal (school of 5+, 12-16 in adults, long tank). sun-catfish: size 10-14 -> 12-16 in; min tank 125 -> 150 gal (adults approach 16-18 in).
 - zigzag-eel, porthole-livebearer, brown-pencilfish, zamora-catfish, garra-rufa, south-american-lungfish: ranges and scientific names checked, OK.
 Next up: the entry after south-american-lungfish in care_data3.py.
+
+## 2026-12-12 (8 entries; care_data3.py: banded-dwarf-cichlid .. humpbacked-limia)
+NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
+- schwartzs-cory: size 2.5-3 -> 2-2.5 in (adults ~2.4 in). tailspot-cory: origin Upper Amazon -> Rio Guapore (Madeira basin), Brazil and Bolivia.
+- banded-dwarf-cichlid, hongslos-dwarf-cichlid, water-starwort, rabauts-cory, burgess-cory, humpbacked-limia: ranges and scientific names checked, OK.
+Next up: care_data3.py from negodagua-tetra.
