@@ -237,3 +237,6 @@ Still unmatched livestock held for uncertain ID, size or CA legality: payara/sab
 
 ## 2026-12-11 update
 Guides: 696 (+7: network, sodalis, melini and narcissus corys; red claw crab; African baby whale; red hump geophagus; aliases chocolate/painted fire red/orange pumpkin/blue pearl/dream blue shrimp, dwarf water lettuce, congo fern, bluefin notho, redline torpedo barb). Red claw crab alias moved off vampire crab guide. Held for Roger: confirm red claw crab (Perisesarma) and mormyrids are fine in CA; marmorkrebs (invasive) and Asian clam left out. Still missing (rare): Hypoptopoma, Glyptothorax, Faunus (devil snail), Malpulutta, Alestopetersius. Petzonesd sitemap unreachable unattended. Real photos: 27 of 696. data.json ~660 KB raw (over 400 KB line).
+
+## 2026-12-13 update
+Guides: 696 (+0). Sitemap index at petzonesd.com/sitemap.xml fetched via TinyFish; product sitemap URLs requested without their ?from=&to= query returned HTTP 400, and pulling ~2,800 slugs into context was not worth it since the 12-07 scan left only held items. No padding added. QA all pass (3 non-care meta descriptions over 160: aquascaping-styles-guide, fish-acclimation-guide, aquarium-salt-guide). Real photos: 27 of 696. data.json ~660 KB raw.

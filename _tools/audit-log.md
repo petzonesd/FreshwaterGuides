@@ -491,3 +491,9 @@ NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
 - schwartzs-cory: size 2.5-3 -> 2-2.5 in (adults ~2.4 in). tailspot-cory: origin Upper Amazon -> Rio Guapore (Madeira basin), Brazil and Bolivia.
 - banded-dwarf-cichlid, hongslos-dwarf-cichlid, water-starwort, rabauts-cory, burgess-cory, humpbacked-limia: ranges and scientific names checked, OK.
 Next up: care_data3.py from negodagua-tetra.
+
+## 2026-12-13 (8 entries; care_data3.py: negodagua-tetra .. copper-tetra)
+NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
+- brown-hoplo: size 6-8 -> 8-9 in; min tank 55 -> 75 gal (adults reach ~9 in). penthorum-sedoides: origin trimmed to eastern North America (P. chinense is the Asian species). dwarf-danionella: removed alias "danionella translucida" (a separate species).
+- negodagua-tetra, pikehead, javanese-loach, phoenix-rasbora, copper-tetra: ranges and scientific names checked, OK.
+Next up: care_data3.py from harttia-catfish.
