@@ -1,5 +1,9 @@
 # Coverage: species Pet Zone sells that still lack a guide
 
+## 2026-12-14 update
+Guides: 697 (+0; staples saturated, no padding). All QA suites green (validate, match, embed, labels, service, mobile, compare). Petzonesd sitemap unreachable unattended. Real photos: 27 of 697 (670 lack one). data.json ~661 KB raw (over 400 KB line). Competitor search: still only generic aquarium apps (TankSync, TankLab, TankBase, FishCare AI); nothing new on TankBud.
+
+
 ## 2026-12-12 update
 Guides: 697 (+1: dwarf synodontis Microsynodontis batesii). Re-scanned ~330 genus names against data.json: staples saturated; remaining gaps rare (Hypoptopoma, Chiloglanis, Austrolebias, Aphanius, Homaloptera, Balitora, Leptobotia, Pimelodella, Hemisynodontis, Rachoviscus). Petzonesd sitemap unreachable unattended. Real photos: 27 of 697 (670 lack one). data.json ~660 KB raw (over 400 KB line). Competitor search: only generic app-store results (TankSync, TankLab aquarium apps) surfaced; nothing new on TankBud.
 

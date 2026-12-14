@@ -497,3 +497,9 @@ NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
 - brown-hoplo: size 6-8 -> 8-9 in; min tank 55 -> 75 gal (adults reach ~9 in). penthorum-sedoides: origin trimmed to eastern North America (P. chinense is the Asian species). dwarf-danionella: removed alias "danionella translucida" (a separate species).
 - negodagua-tetra, pikehead, javanese-loach, phoenix-rasbora, copper-tetra: ranges and scientific names checked, OK.
 Next up: care_data3.py from harttia-catfish.
+
+## 2026-12-14 (9 entries; care_data3.py: harttia-catfish .. dwarf-synodontis, end of the bulk files)
+NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
+- red-hump-geophagus: min tank 75 -> 90 gal (8-10 in males, group, floor space).
+- harttia-catfish, network-cory, sodalis-cory, melini-cory, narcissus-cory, red-claw-crab, baby-whale-fish, dwarf-synodontis: ranges and scientific names checked, OK.
+All bulk entries (care_data2.py, care_data3.py) have now been checked once. Next up: re-audit with fetched sources when available, starting from care_data.py originals.
