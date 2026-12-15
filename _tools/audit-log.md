@@ -503,3 +503,9 @@ NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
 - red-hump-geophagus: min tank 75 -> 90 gal (8-10 in males, group, floor space).
 - harttia-catfish, network-cory, sodalis-cory, melini-cory, narcissus-cory, red-claw-crab, baby-whale-fish, dwarf-synodontis: ranges and scientific names checked, OK.
 All bulk entries (care_data2.py, care_data3.py) have now been checked once. Next up: re-audit with fetched sources when available, starting from care_data.py originals.
+
+## 2026-12-15 (8 entries; care_data.py originals, pass 2 start: tiger-barb, zebra-danio, harlequin-rasbora, oscar, discus, clown-loach, congo-tetra, boesemani-rainbowfish)
+NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
+- tiger-barb: min tank 20 -> 30 gal (group of 8+, active). zebra-danio: 10 -> 15 gal; wording "cycling-friendly" -> "beginner community tanks" (fish-in cycling is discouraged). harlequin-rasbora: 10 -> 15 gal (group of 6+). oscar: 75 -> 125 gal (12-14 in, heavy bioload, pair needs more). discus: 75 -> 90 gal (group of 5+ adults). congo-tetra: 29 -> 40 gal (3.5 in, active school, long tank). boesemani-rainbowfish: 40 -> 55 gal (4.5 in school).
+- clown-loach: ranges, size and 125 gal checked, OK.
+Next up: care_data.py from convict-cichlid onward (skip those already covered).

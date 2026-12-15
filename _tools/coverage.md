@@ -1,5 +1,8 @@
 # Coverage: species Pet Zone sells that still lack a guide
 
+## 2026-12-15 update
+Guides: 697 (+0; staples saturated, no padding). Petzonesd sitemap WebFetch still blocked unattended (permission not answered). Real photos: 27 of 697 (670 lack one). data.json ~661 KB raw (over 400 KB line). All QA suites green.
+
 ## 2026-12-14 update
 Guides: 697 (+0; staples saturated, no padding). All QA suites green (validate, match, embed, labels, service, mobile, compare). Petzonesd sitemap unreachable unattended. Real photos: 27 of 697 (670 lack one). data.json ~661 KB raw (over 400 KB line). Competitor search: still only generic aquarium apps (TankSync, TankLab, TankBase, FishCare AI); nothing new on TankBud.
 
