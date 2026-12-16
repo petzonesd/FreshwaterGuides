@@ -137,7 +137,7 @@ ANIMALS = [
  A("convict-cichlid","Convict Cichlid","Amatitlania nigrofasciata","fish","Cichlidae","Central America","4-5 in",(74,79),(6.5,8.0),30,"Aggressive, especially when breeding","Pair","Bottom to mid","Beginner","Omnivore: pellets, frozen foods","8-10 years",
    "A hardy, prolific, feisty cichlid. A great first cichlid for a species tank, but tankmates will be bullied when it breeds.",
    ["Best kept in a pair, alone or with large tough fish.","Provide caves.","Breeds easily."],aka=["convicts","zebra cichlid"]),
- A("electric-yellow-lab","Electric Yellow Lab","Labidochromis caeruleus","fish","Cichlidae","Lake Malawi, Africa","4 in",(76,82),(7.8,8.6),30,"Semi-aggressive (mild for a mbuna)","One male with several females","Mid to bottom","Beginner","Omnivore: cichlid pellets and veggie foods","6-10 years",
+ A("electric-yellow-lab","Electric Yellow Lab","Labidochromis caeruleus","fish","Cichlidae","Lake Malawi, Africa","4 in",(76,82),(7.8,8.6),40,"Semi-aggressive (mild for a mbuna)","One male with several females","Mid to bottom","Beginner","Omnivore: cichlid pellets and veggie foods","6-10 years",
    "A bright yellow Lake Malawi mbuna and one of the gentler ones. Needs hard, alkaline water and rockwork, and does best with other Malawi cichlids.",
    ["Needs hard, alkaline water.","Stack rocks for caves, with sturdy placement.","Keep other Malawi fish, not tropical community fish."],aka=["yellow lab","electric yellow","electric yellows","yellow labs"]),
  A("kribensis","Kribensis","Pelvicachromis pulcher","fish","Cichlidae","West Africa","3-4 in",(73,82),(6.0,7.5),20,"Semi-aggressive when breeding","Pair","Bottom","Beginner","Omnivore: pellets, frozen foods","5 years",

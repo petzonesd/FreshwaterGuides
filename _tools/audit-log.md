@@ -509,3 +509,9 @@ NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
 - tiger-barb: min tank 20 -> 30 gal (group of 8+, active). zebra-danio: 10 -> 15 gal; wording "cycling-friendly" -> "beginner community tanks" (fish-in cycling is discouraged). harlequin-rasbora: 10 -> 15 gal (group of 6+). oscar: 75 -> 125 gal (12-14 in, heavy bioload, pair needs more). discus: 75 -> 90 gal (group of 5+ adults). congo-tetra: 29 -> 40 gal (3.5 in, active school, long tank). boesemani-rainbowfish: 40 -> 55 gal (4.5 in school).
 - clown-loach: ranges, size and 125 gal checked, OK.
 Next up: care_data.py from convict-cichlid onward (skip those already covered).
+
+## 2026-12-16 (8 entries; care_data.py originals: convict-cichlid .. fancy-goldfish)
+NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
+- electric-yellow-lab: min tank 30 -> 40 gal (group with a male and several females; mbuna need floor space and rockwork).
+- convict-cichlid, kribensis, jack-dempsey, flowerhorn, pea-puffer, figure-8-puffer, fancy-goldfish: ranges and scientific names checked, OK.
+Next up: care_data.py after fancy-goldfish.
