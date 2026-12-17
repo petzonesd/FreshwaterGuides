@@ -1791,3 +1791,19 @@ MORE_ANIMALS += [
   "A small, shy African squeaker catfish, far smaller than the usual Synodontis species. It spends the day in caves and crevices and comes out at dusk. It suits a calm tank with soft sand, rock and wood caves and gentle tankmates, and needs clean, well-oxygenated water.",
   ["Provide several caves, one per fish, with rock or wood hides.","Feed sinking food after lights-out so it is not outcompeted.","Do not mix with boisterous or large tankmates; keep water clean and stable."],aka=["dwarf synodontis","microsynodontis batesii","microsynodontis","bates dwarf synodontis","batesii catfish"]),
 ]
+
+# ---- Batch 2026-12-17 (Seriously Fish checked for the two new species) ----
+MORE_ANIMALS += [
+ A("starry-night-cichlid","Starry Night Cichlid","Paratilapia polleni","fish","Cichlidae","Madagascar","10-11 in",(72,80),(6.5,8.0),75,"Predatory; aggressive toward its own kind","Single fish or a bonded pair","Bottom to mid","Intermediate","Carnivore: sinking cichlid pellets, frozen fish and shrimp, earthworms; no need for live feeder fish","8-10+ years",
+  "A large Madagascan cichlid, also called the marakeli or black diamond cichlid, with pale spots on a dark body. It is fairly calm toward fish too big to swallow but will eat small tankmates and fights its own kind. Keep one, or a bonded pair in a long tank with caves, roots and a sandy bottom. It is sensitive to big water changes, so change smaller amounts more often.",
+  ["Plan on 75 gallons or more for one fish and a long tank of 4 ft+ for a pair.","Do not mix the small-spot and large-spot forms; they hybridize.","Make small, frequent water changes and watch for white-spot (velvet) after stress."],aka=["starry night cichlid paratilapia polleni","paratilapia polleni","polleni cichlid","marakeli cichlid","black diamond cichlid","madagascar black diamond cichlid"]),
+ A("orange-hatchet-danio","Orange Hatchet Danio","Neochela dadiburjori","fish","Danionidae","Western Ghats, India","1.2 in",(68,75),(6.0,7.5),20,"Very peaceful, shy","Schooling, keep 8-10+","Surface","Intermediate","Micro pellets and flakes plus small frozen or live foods such as daphnia and baby brine shrimp","2-4 years",
+  "A tiny, peaceful surface-dwelling cyprinid with an orange-gold glow, sold as the orange or harlequin hatchet and also known as dadio. It is not a true hatchetfish. It does best in a quiet planted tank with floating plants, gentle flow and cool-to-moderate, steady temperatures. Fussy at first, so offer small live or frozen foods.",
+  ["Keep a group of 8-10 or more.","Use floating plants for cover and a tight lid; it jumps.","Choose tiny, calm tankmates and keep the temperature steady."],aka=["orange hatchet danio","orange hatchet","chela dadiburjori","chela orange hatchet","dadio","dadibur's brilliance orange hatchetfish","neochela dadiburjori","laubuka dadiburjori","danio chela orange hatchet"]),
+]
+ALIAS_INTO.setdefault("royal-tetra", []).extend(["blue king tetra"])
+ALIAS_INTO.setdefault("golden-dwarf-cichlid", []).extend(["dwarf golden eye cichlid","golden eyed dwarf cichlid"])
+ALIAS_INTO.setdefault("purple-spotted-gudgeon", []).extend(["purple spotted mogurnda gudgeon","mogurnda gudgeon"])
+ALIAS_INTO.setdefault("celebes-halfbeak", []).extend(["celebes half beak livebearer"])
+ALIAS_INTO.setdefault("bamboo-shrimp", []).extend(["wood shrimp"])
+ALIAS_INTO.setdefault("bucephalandra-varieties", []).extend(["bucephalandra artemis","bucephalndra artemis","bucephalandra kedagang","kedagang round mini"])

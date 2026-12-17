@@ -515,3 +515,8 @@ NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
 - electric-yellow-lab: min tank 30 -> 40 gal (group with a male and several females; mbuna need floor space and rockwork).
 - convict-cichlid, kribensis, jack-dempsey, flowerhorn, pea-puffer, figure-8-puffer, fancy-goldfish: ranges and scientific names checked, OK.
 Next up: care_data.py after fancy-goldfish.
+
+## 2026-12-17 (8 entries; care_data.py originals: comet-goldfish .. fire-belly-newt)
+NOTE: no fetched care sources for these (unattended); checks from general hobby knowledge. New guides starry-night-cichlid and orange-hatchet-danio were checked against Seriously Fish.
+- comet-goldfish, silver-arowana, neocaridina-shrimp, amano-shrimp, nerite-snail, mystery-snail, african-dwarf-frog, fire-belly-newt: ranges, sizes and scientific names checked, OK. Flag for Roger: mystery snail (Pomacea) may be restricted in California; confirm with CDFW 14 CCR 671 before selling.
+Next up: care_data.py entries after fire-belly-newt.

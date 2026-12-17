@@ -250,3 +250,8 @@ Guides: 696 (+7: network, sodalis, melini and narcissus corys; red claw crab; Af
 
 ## 2026-12-13 update
 Guides: 696 (+0). Sitemap index at petzonesd.com/sitemap.xml fetched via TinyFish; product sitemap URLs requested without their ?from=&to= query returned HTTP 400, and pulling ~2,800 slugs into context was not worth it since the 12-07 scan left only held items. No padding added. QA all pass (3 non-care meta descriptions over 160: aquascaping-styles-guide, fish-acclimation-guide, aquarium-salt-guide). Real photos: 27 of 696. data.json ~660 KB raw.
+
+## 2026-12-17 update
+Guides: 699 (+2: starry night cichlid (Paratilapia polleni), orange hatchet danio (Neochela dadiburjori); aliases: blue king tetra -> royal tetra, dwarf golden eye cichlid, purple spotted mogurnda gudgeon, Celebes half-beak livebearer, wood shrimp -> bamboo shrimp, Bucephalandra artemis/kedagang). Pet Zone sitemap fetched via TinyFish (sitemap.xml index; product sitemaps need the ?from=&to= query exactly as listed); 2,800 slugs, ~290 unmatched after supply filter, nearly all supplies.
+Still held (ID unclear, size or CA legality): L-number plecos, payara, mahseer, goonch, marbled gar (check CA), gulper catfish, tarpon, sumo/panda/UFO loach, samurai gourami, green fire/toucan/reed/red cherry/candy cane/slender tetras, yellow phantom tetra, silver-tipped shark, white-tip shark catfish, Parambassis lala (no numeric sources found), darter characin, bandit cichlid, Zimbabwe rock cichlid, tibee/tiger bee/crystal shrimp (Caridina varieties, need a guide), freshwater clams/mussels, rainbow and tomato crabs.
+Real photos: 27 of 699.
