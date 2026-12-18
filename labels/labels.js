@@ -68,12 +68,37 @@
     });
     return bs >= 0.6 ? best : -1;
   }
+  // Split one CSV line (commas or semicolons, optional double quotes) into cells.
+  function csvCells(line) {
+    var out = [], cur = '', q = false, i, c;
+    for (i = 0; i < line.length; i++) {
+      c = line.charAt(i);
+      if (q) { if (c === '"') { if (line.charAt(i + 1) === '"') { cur += '"'; i++; } else q = false; } else cur += c; }
+      else if (c === '"') q = true;
+      else if (c === ',' || c === ';') { out.push(cur); cur = ''; }
+      else cur += c;
+    }
+    out.push(cur);
+    return out.map(function (x) { return x.trim(); });
+  }
+  var HEAD = /^(name|item|product|species|fish|title|description)$/i;
+  var MONEY = /^\$?\s*[0-9]+(?:\.[0-9]{1,2})?$/;
+  function fmtPrice(p) { p = String(p || '').trim(); return /^[0-9]+(\.[0-9]{1,2})?$/.test(p) ? '$' + (/\.[0-9]$/.test(p) ? p + '0' : p) : p; }
   function parseLine(line) {
     var s = line.trim(); if (!s) return null;
-    var price = '', m = s.match(/\s*[|\t]\s*(.+)$/);
+    var price = '', m;
+    // CSV style: name,price  or  "Name, with comma",$3.99  (price = last cell that looks like money)
+    if (s.indexOf('|') < 0 && s.indexOf('\t') < 0 && /[,;]/.test(s)) {
+      var cells = csvCells(s);
+      if (cells.length >= 2 && cells.every(function (c) { return HEAD.test(c) || /^(price|cost|retail|sku|qty)$/i.test(c); })) return null; // header row
+      var pi = -1;
+      for (var k = cells.length - 1; k >= 1; k--) if (MONEY.test(cells[k])) { pi = k; break; }
+      if (pi > 0 && cells[0]) return { raw: cells[0], price: fmtPrice(cells[pi]) };
+    }
+    m = s.match(/\s*[|\t]\s*(.+)$/);
     if (m) { price = m[1].trim(); s = s.slice(0, m.index).trim(); }
-    else { m = s.match(/[\s,\-–]*\$\s*([0-9]+(?:\.[0-9]{1,2})?)\s*$/); if (m) { price = '$' + m[1]; s = s.slice(0, m.index).trim(); } }
-    if (/^[0-9]+(\.[0-9]{1,2})?$/.test(price)) price = '$' + price;
+    else { m = s.match(/[\s,\-\u2013]*\$\s*([0-9]+(?:\.[0-9]{1,2})?)\s*$/); if (m) { price = '$' + m[1]; s = s.slice(0, m.index).trim(); } }
+    price = fmtPrice(price);
     return s ? { raw: s, price: price } : null;
   }
 

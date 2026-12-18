@@ -1,5 +1,8 @@
 # Coverage: species Pet Zone sells that still lack a guide
 
+## 2026-12-18 update
+Guides: 699 (+0; staples saturated, no padding). Petzonesd sitemap not fetched (unattended, blocked). Real photos: 27 of 699 (672 lack one). Upgrade: /labels/ now accepts CSV paste (name,price; header row skipped). All QA suites green. Open flag for Roger: mystery snail (Pomacea) California status.
+
 ## 2026-12-16 update
 Guides: 697 (+0; staples saturated, no padding). Petzonesd sitemap unreachable unattended. Real photos: 27 of 697 (670 lack one). data.json ~661 KB raw (over 400 KB line). All QA suites green.
 

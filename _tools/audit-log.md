@@ -520,3 +520,9 @@ Next up: care_data.py after fancy-goldfish.
 NOTE: no fetched care sources for these (unattended); checks from general hobby knowledge. New guides starry-night-cichlid and orange-hatchet-danio were checked against Seriously Fish.
 - comet-goldfish, silver-arowana, neocaridina-shrimp, amano-shrimp, nerite-snail, mystery-snail, african-dwarf-frog, fire-belly-newt: ranges, sizes and scientific names checked, OK. Flag for Roger: mystery snail (Pomacea) may be restricted in California; confirm with CDFW 14 CCR 671 before selling.
 Next up: care_data.py entries after fire-belly-newt.
+
+## 2026-12-18 (8 entries; care_data.py originals: cardinal-tetra .. cherry-barb)
+NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
+- cardinal-tetra: min tank 15 -> 20 gal (group of 8+). ember-tetra: 5 -> 10 gal (group of 8+). black-skirt-tetra: size 2.5 -> 2.5-3 in, min tank 20 -> 30 gal (active school, fin-nipper). lemon-tetra: 15 -> 20 gal. white-cloud-mountain-minnow: 10 -> 15 gal (group of 8+).
+- rummy-nose-tetra, celestial-pearl-danio, cherry-barb: ranges and scientific names checked, OK.
+Next up: care_data.py originals after cherry-barb (skip any already in this log).
