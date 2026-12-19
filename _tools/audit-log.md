@@ -526,3 +526,9 @@ NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
 - cardinal-tetra: min tank 15 -> 20 gal (group of 8+). ember-tetra: 5 -> 10 gal (group of 8+). black-skirt-tetra: size 2.5 -> 2.5-3 in, min tank 20 -> 30 gal (active school, fin-nipper). lemon-tetra: 15 -> 20 gal. white-cloud-mountain-minnow: 10 -> 15 gal (group of 8+).
 - rummy-nose-tetra, celestial-pearl-danio, cherry-barb: ranges and scientific names checked, OK.
 Next up: care_data.py originals after cherry-barb (skip any already in this log).
+
+## 2026-12-19 (8 entries; care_data.py originals: guppy .. kuhli-loach)
+NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
+- molly: min tank 20 -> 30 gal (group, active, sailfin types grow larger). panda-corydoras: min tank 15 -> 20 gal (group of 6+ needs floor space).
+- guppy, endlers-livebearer, platy, swordtail, bronze-corydoras, kuhli-loach: ranges and scientific names checked, OK.
+Next up: care_data.py originals after kuhli-loach (skip any already in this log).

@@ -1,5 +1,8 @@
 # Coverage: species Pet Zone sells that still lack a guide
 
+## 2026-12-19 update
+Guides: 699 (+0; staples saturated, re-scanned ~160 names, no padding). Petzonesd sitemap not fetched (unattended). Real photos: 27 of 699 (672 lack one). data.json ~664 KB raw (over 400 KB line; propose slimming fields the embed does not need). All QA suites green. Audit: molly and panda cory min tanks raised. Still open for Roger: mystery snail CA status.
+
 ## 2026-12-18 update
 Guides: 699 (+0; staples saturated, no padding). Petzonesd sitemap not fetched (unattended, blocked). Real photos: 27 of 699 (672 lack one). Upgrade: /labels/ now accepts CSV paste (name,price; header row skipped). All QA suites green. Open flag for Roger: mystery snail (Pomacea) California status.
 
