@@ -112,7 +112,7 @@ ANIMALS = [
  A("pearl-gourami","Pearl Gourami","Trichopodus leerii","fish","Osphronemidae","Southeast Asia","4-5 in",(77,82),(6.0,8.0),30,"Peaceful","Pair or solitary","Top to mid","Beginner","Omnivore: flakes, pellets, frozen foods","4-8 years",
    "An elegant, gentle gourami with a lace-like pattern. Likes a planted tank with floating plants and calm tankmates.",
    ["Floating plants make them more confident.","Avoid boisterous fin-nippers."],aka=["pearl gouramis","lace gourami"]),
- A("blue-gourami","Blue Gourami (Three Spot)","Trichopodus trichopterus","fish","Osphronemidae","Southeast Asia","5-6 in",(72,82),(6.0,8.0),30,"Semi-aggressive","Solitary or pair","Top to mid","Beginner","Omnivore: flakes, pellets, frozen foods","4-6 years",
+ A("blue-gourami","Blue Gourami (Three Spot)","Trichopodus trichopterus","fish","Osphronemidae","Southeast Asia","5-6 in",(72,82),(6.0,8.0),40,"Semi-aggressive","Solitary or pair","Top to mid","Beginner","Omnivore: flakes, pellets, frozen foods","4-6 years",
    "A big, hardy gourami that can be pushy with smaller or similar-shaped fish. Better in a larger, well-planted tank.",
    ["Males can be aggressive with each other.","Needs a larger tank than small gouramis."],aka=["three spot gourami","opaline gourami","gold gourami"]),
  # ---------------- Cichlids ----------------

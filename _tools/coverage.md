@@ -1,5 +1,8 @@
 # Coverage: species Pet Zone sells that still lack a guide
 
+## 2026-12-20 update
+Guides: 699 (+0; staples saturated, no padding). Petzonesd sitemap not fetched (unattended). Real photos: 27 of 699 (672 lack one). data.json 664 KB raw / 146 KB gzip (over 400 KB line). Proposal: split into a slim core (slug,name,sci,aka,temperament,photo,tank,temp,ph) for labels/embed and lazy-load note/tips/diet/origin only on pages that need them (note+tips are ~212 KB). Audit: blue gourami min tank 40 gal. Open flags for Roger: mystery snail CA status; guides/aquarium-dechlorinator-guide title is 63 chars (other task's page).
+
 ## 2026-12-19 update
 Guides: 699 (+0; staples saturated, re-scanned ~160 names, no padding). Petzonesd sitemap not fetched (unattended). Real photos: 27 of 699 (672 lack one). data.json ~664 KB raw (over 400 KB line; propose slimming fields the embed does not need). All QA suites green. Audit: molly and panda cory min tanks raised. Still open for Roger: mystery snail CA status.
 

@@ -532,3 +532,9 @@ NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
 - molly: min tank 20 -> 30 gal (group, active, sailfin types grow larger). panda-corydoras: min tank 15 -> 20 gal (group of 6+ needs floor space).
 - guppy, endlers-livebearer, platy, swordtail, bronze-corydoras, kuhli-loach: ranges and scientific names checked, OK.
 Next up: care_data.py originals after kuhli-loach (skip any already in this log).
+
+## 2026-12-20 (8 entries; care_data.py originals: bristlenose-pleco .. oscar)
+NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
+- blue-gourami: min tank 30 -> 40 gal (5-6 in, males squabble, active).
+- bristlenose-pleco, otocinclus, siamese-algae-eater, betta, dwarf-gourami, honey-gourami, pearl-gourami, german-blue-ram, bolivian-ram, cockatoo-apistogramma, angelfish: ranges, sizes and scientific names checked, OK (oscar, discus already done 12-15).
+Next up: care_data.py originals after angelfish/oscar (skip any already in this log).
