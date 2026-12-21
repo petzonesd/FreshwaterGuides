@@ -5,6 +5,7 @@ Excludes: care/ (owned by the sibling task)
 Checks: internal links resolve, JSON-LD parses, sitemap entries exist on disk,
 footer sites-row present, meta description length, title length.
 """
+import html
 import json
 import os
 import re
@@ -68,18 +69,19 @@ for fp in files:
     # meta description length
     md = re.search(r'<meta name="description" content="([^"]*)"', content)
     if md:
-        dlen = len(md.group(1))
+        dlen = len(html.unescape(md.group(1)))
         if dlen > 165:
             warnings.append(f"{rel}: meta description {dlen} chars (>165)")
     elif fp.endswith("index.html"):
         warnings.append(f"{rel}: no meta description")
 
-    # title length
+    # title length (decode HTML entities first, e.g. "&amp;" is 1 real char, not 5)
     t = re.search(r"<title>([^<]*)</title>", content)
     if t:
-        tlen = len(t.group(1))
+        title_text = html.unescape(t.group(1))
+        tlen = len(title_text)
         if tlen > 65:
-            warnings.append(f"{rel}: title {tlen} chars (>65): {t.group(1)}")
+            warnings.append(f"{rel}: title {tlen} chars (>65): {title_text}")
 
     # sitemap presence for guide/content pages (skip labels, which is a tool, not content)
     if rel.startswith("guides/") or rel.startswith("fish/") or rel.startswith("aquascaping/") or rel.startswith("shrimp/") or rel.startswith("san-diego/") or rel == "glossary/index.html" or rel == "index.html":
