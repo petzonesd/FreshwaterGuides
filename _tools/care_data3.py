@@ -68,7 +68,7 @@ MORE_ANIMALS = [
  A("festivum-cichlid","Festivum Cichlid","Mesonauta festivus","fish","Cichlidae","Amazon and Orinoco basins, South America","6 in",(75,82),(5.5,7.5),55,"Peaceful to semi-aggressive","Pairs or small groups","Mid","Intermediate","Omnivore: cichlid pellets, flakes, frozen foods","8-10 years",
   "A tall, flat-bodied cichlid with a dark flank stripe. It is calmer than many cichlids but can be territorial when breeding and may eat very small fish.",
   ["Provide height, caves and wood.","Do not keep with tiny tetras.","Use a larger tank for a group."],aka=["festivum cichlids","festivum","flag cichlid","mesonauta festivus","festivum cichlid mesonauta festivus"]),
- A("green-terror","Green Terror","Andinoacara rivulatus","fish","Cichlidae","Ecuador and Peru, South America","8-12 in",(68,79),(6.5,7.5),75,"Aggressive, territorial","Pair or solitary","Bottom to mid","Intermediate","Omnivore: cichlid pellets, frozen foods, vegetables","8-10 years",
+ A("green-terror","Green Terror","Andinoacara rivulatus","fish","Cichlidae","Ecuador and Peru, South America","8-12 in",(68,79),(6.5,7.5),90,"Aggressive, territorial","Pair or solitary","Bottom to mid","Intermediate","Omnivore: cichlid pellets, frozen foods, vegetables","8-10 years",
   "A bold, blue-green cichlid with a bright face. Males grow big and aggressive and are best in a large tank with sturdy tankmates of similar size.",
   ["Plan for a large tank for an adult.","Provide caves and broken sight lines.","Do not keep with small fish."],aka=["green terror cichlid","gold saum green terror","andinoacara rivulatus","aequidens rivulatus","gold saum","green terror cichlids"]),
  A("sailfin-pleco","Sailfin Pleco","Pterygoplichthys gibbiceps","fish","Loricariidae","Amazon basin, South America","16-20 in",(72,82),(6.5,7.5),150,"Peaceful, may become territorial with other plecos","Solitary","Bottom","Intermediate","Herbivore: algae wafers, vegetables, driftwood, some protein","10-15 years",
@@ -549,7 +549,7 @@ MORE_PLANTS += [
 
 # Batch 2026-10-21: original text, conservative general-hobby ranges.
 MORE_ANIMALS += [
- A("texas-cichlid","Texas Cichlid","Herichthys cyanoguttatus","fish","Cichlidae","Rio Grande basin, Texas and northeastern Mexico","10-12 in",(70,80),(7.0,8.0),75,"Aggressive, territorial","Pair or solitary","Bottom to mid","Intermediate","Omnivore: cichlid pellets, frozen foods, some vegetable matter","10-15 years",
+ A("texas-cichlid","Texas Cichlid","Herichthys cyanoguttatus","fish","Cichlidae","Rio Grande basin, Texas and northeastern Mexico","10-12 in",(70,80),(7.0,8.0),90,"Aggressive, territorial","Pair or solitary","Bottom to mid","Intermediate","Omnivore: cichlid pellets, frozen foods, some vegetable matter","10-15 years",
   "A stocky, pearl-spotted cichlid from the Rio Grande area. It is a bold, digging, territorial fish that outgrows most home tanks, so give it a large tank, strong filtration and tankmates that can hold their own.",
   ["A pair needs 75 gallons at minimum; more if there are tankmates.","Expect digging; secure rocks and keep plants in pots.","Keep it with similarly sized, sturdy fish, not small community fish."],aka=["texas cichlids","herichthys cyanoguttatus","texas pearl cichlid","rio grande cichlid","blue texas cichlid","green texas cichlid"]),
  A("rainbow-cichlid","Rainbow Cichlid","Herotilapia multispinosa","fish","Cichlidae","Honduras to Costa Rica, Central America","4-6 in",(72,82),(7.0,8.0),55,"Semi-aggressive, territorial when breeding","Pair or small group in a large tank","Mid to bottom","Intermediate","Omnivore: cichlid pellets, frozen foods, vegetable matter","8-10 years",
@@ -1807,3 +1807,11 @@ ALIAS_INTO.setdefault("purple-spotted-gudgeon", []).extend(["purple spotted mogu
 ALIAS_INTO.setdefault("celebes-halfbeak", []).extend(["celebes half beak livebearer"])
 ALIAS_INTO.setdefault("bamboo-shrimp", []).extend(["wood shrimp"])
 ALIAS_INTO.setdefault("bucephalandra-varieties", []).extend(["bucephalandra artemis","bucephalndra artemis","bucephalandra kedagang","kedagang round mini"])
+
+# ---- Batch 2026-12-21 ----
+MORE_PLANTS += [
+ P("microcarpaea-minima","Microcarpaea (Australian Dwarf Baby Tears)","Microcarpaea minima","Phrymaceae","Australia, Asia and Africa (wetlands)","1-2 in","High","Recommended","Foreground, carpeting","Moderate",(68,82),(6.0,7.5),"Advanced","Division of runners",
+  "A tiny, bright-green carpeting plant with small rounded leaves, sold as an alternative to dwarf baby tears. It forms a dense low carpet under strong light, with CO2 and fertilizer, and is usually sold tissue-cultured.",
+  ["Plant in very small tufts, a little apart, so light reaches the base.","Needs strong light and CO2 to stay low; trim often to keep the carpet from lifting.","Keep algae off the leaves with steady lighting and clean water."],aka=["microcarpaea minima","microcarpaea minima merrill","microcarpaea tissue culture"]),
+]
+ALIAS_INTO.setdefault("pike-cichlid", []).extend(["atabapo pike cichlid","red atabapo pike cichlid"])

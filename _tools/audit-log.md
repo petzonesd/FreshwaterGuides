@@ -538,3 +538,9 @@ NOTE: no fetched care sources (unattended); checks from general hobby knowledge.
 - blue-gourami: min tank 30 -> 40 gal (5-6 in, males squabble, active).
 - bristlenose-pleco, otocinclus, siamese-algae-eater, betta, dwarf-gourami, honey-gourami, pearl-gourami, german-blue-ram, bolivian-ram, cockatoo-apistogramma, angelfish: ranges, sizes and scientific names checked, OK (oscar, discus already done 12-15).
 Next up: care_data.py originals after angelfish/oscar (skip any already in this log).
+
+## 2026-12-21 (8 entries: festivum-cichlid .. livingstonii-cichlid)
+NOTE: checked from general hobby knowledge (unattended).
+- green-terror: min tank 75 -> 90 gal (up to 12 in, aggressive, needs floor space). texas-cichlid: 75 -> 90 gal (males 12 in+).
+- festivum-cichlid, pretty-tetra, royal-tetra, golden-dwarf-danio, rainbow-cichlid, livingstonii-cichlid: ranges, sizes, scientific names OK.
+Next up: pagoda-snail, banded-leporinus, fire-eel and the rest of the unaudited list.

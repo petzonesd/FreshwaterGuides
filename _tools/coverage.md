@@ -1,5 +1,8 @@
 # Coverage: species Pet Zone sells that still lack a guide
 
+## 2026-12-21 update
+Guides: 700 (+1: Microcarpaea minima; alias Atabapo pike cichlid -> pike cichlid). Petzonesd product sitemap WAS reachable today (www.petzonesd.com/xmlsitemap.php, products_1..3 on petzonesd.com); sampled ~150 live slugs from products_3: nearly all already covered. Still no guide/uncertain: Aciotis acuminifolia (plant), raccoon shrimp and golden dust shrimp (unclear morph names). Real photos: 27 of 700 (673 lack one). data.json ~665 KB raw (over 400 KB line). Audit: green terror and Texas cichlid min tank 90 gal. All QA suites green.
+
 ## 2026-12-20 update
 Guides: 699 (+0; staples saturated, no padding). Petzonesd sitemap not fetched (unattended). Real photos: 27 of 699 (672 lack one). data.json 664 KB raw / 146 KB gzip (over 400 KB line). Proposal: split into a slim core (slug,name,sci,aka,temperament,photo,tank,temp,ph) for labels/embed and lazy-load note/tips/diet/origin only on pages that need them (note+tips are ~212 KB). Audit: blue gourami min tank 40 gal. Open flags for Roger: mystery snail CA status; guides/aquarium-dechlorinator-guide title is 63 chars (other task's page).
 
