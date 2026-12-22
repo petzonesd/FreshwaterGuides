@@ -56,6 +56,11 @@
 <pre><code>&lt;div data-fwg-care="auto" data-name="{{ product.title | escape }}"&gt;&lt;/div&gt;
 &lt;script src="https://freshwaterguides.com/embed/care.js" defer&gt;&lt;/script&gt;</code></pre>
 
+<h2>Options: compact layout and chosen fields</h2>
+<p>Add <code>data-compact</code> for a tighter box, and <code>data-fields</code> to show only some rows. Field keys for animals: <code>range size water tank temperament social level difficulty</code>. For plants: <code>light co2 placement height water difficulty</code>.</p>
+<pre><code>&lt;div data-fwg-care="neon-tetra" data-compact data-fields="size,water,tank"&gt;&lt;/div&gt;</code></pre>
+<div class="demo"><p class="demo-title">Compact, three fields:</p><div data-fwg-care="neon-tetra" data-compact data-fields="size,water,tank"></div></div>
+
 <h2>BigCommerce: Script Manager, product pages</h2>
 <p>Add a footer script in Script Manager, limited to product pages. Test on one product first, because theme selectors vary:</p>
 <pre><code>&lt;script&gt;

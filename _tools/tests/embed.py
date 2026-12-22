@@ -17,3 +17,9 @@ with sync_playwright() as p:
         ok= shown if t in SHOW else not shown
         if not ok: bad+=1;print('BAD',t,shown)
     print('embed BAD',bad)
+    # options: data-fields and data-compact
+    pg.set_content('<div id="host" data-fwg-care="neon-tetra" data-compact data-fields="size,water,tank"></div><script src="https://freshwaterguides.com/embed/care.js"></script>')
+    pg.wait_for_timeout(400)
+    r=pg.evaluate("(()=>{const h=document.getElementById('host');return [h.querySelectorAll('dt').length,!!h.querySelector('.fwg-compact'),[].map.call(h.querySelectorAll('dt'),x=>x.textContent).join('|')]})()")
+    if r[0]!=3 or not r[1]: bad+=1;print('BAD options',r)
+    print('embed options',r)

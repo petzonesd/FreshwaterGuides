@@ -544,3 +544,9 @@ NOTE: checked from general hobby knowledge (unattended).
 - green-terror: min tank 75 -> 90 gal (up to 12 in, aggressive, needs floor space). texas-cichlid: 75 -> 90 gal (males 12 in+).
 - festivum-cichlid, pretty-tetra, royal-tetra, golden-dwarf-danio, rainbow-cichlid, livingstonii-cichlid: ranges, sizes, scientific names OK.
 Next up: pagoda-snail, banded-leporinus, fire-eel and the rest of the unaudited list.
+
+## 2026-12-22 (8 entries: pagoda-snail .. clown-barb)
+NOTE: checked from general hobby knowledge (unattended).
+- giant-freshwater-prawn: min tank 55 -> 75 gal (6-10 in, territorial males, needs room and hiding places). Flag for Roger: confirm CA legality of Macrobrachium rosenbergii before selling.
+- pagoda-snail, banded-leporinus, fire-eel, pink-tail-chalceus, royal-farlowella, heterotis, clown-barb: ranges, sizes and scientific names checked, OK.
+Next up: remaining unaudited entries (saulosi-cichlid, redtail-splitfin, butterfly-goodeid, rosy-bitterling, compressiceps-cichlid ...).

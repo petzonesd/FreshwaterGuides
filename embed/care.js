@@ -1,6 +1,7 @@
 /*! Freshwater Guides care block — embeddable care facts for aquarium product pages.
     Usage:  <div data-fwg-care="neon-tetra"></div>   (or a name: "Neon Tetra")
             <div data-fwg-care="auto" data-title="h1.product-title"></div>
+            Options: data-compact  data-fields="size,water,tank"  (keys: range size water tank temperament social level difficulty; plants: light co2 placement height water difficulty)
             <script src="https://freshwaterguides.com/embed/care.js" defer></script>
     Docs: https://freshwaterguides.com/embed/   */
 (function () {
@@ -9,7 +10,7 @@
   var CSS = '.fwg-care{box-sizing:border-box;margin:1.2em 0;padding:1em 1.2em;border:1px solid #d9e5e1;border-left:4px solid #bfdc78;border-radius:4px;background:#fff;color:#10343b;font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:640px}' +
     '.fwg-care *{box-sizing:border-box}.fwg-care h3{margin:0 0 .2em;font-size:1.05em;color:#0b3f4a}.fwg-care .fwg-sci{margin:0 0 .6em;font-style:italic;color:#557177;font-size:.9em}' +
     '.fwg-care dl{display:grid;grid-template-columns:max-content 1fr;gap:.2em 1em;margin:0}.fwg-care dt{font-weight:700;color:#0b3f4a}.fwg-care dd{margin:0}' +
-    '.fwg-care .fwg-more{margin:.7em 0 0}.fwg-care a{color:#0b3f4a;font-weight:700}.fwg-care .fwg-credit{margin:.4em 0 0;font-size:.8em;color:#557177}';
+    '.fwg-care.fwg-compact{padding:.6em .9em;margin:.8em 0;font-size:13px}.fwg-compact h3{font-size:1em}.fwg-compact .fwg-sci,.fwg-compact .fwg-credit{display:none}.fwg-compact dl{gap:.1em .8em}.fwg-care .fwg-more{margin:.7em 0 0}.fwg-care a{color:#0b3f4a;font-weight:700}.fwg-care .fwg-credit{margin:.4em 0 0;font-size:.8em;color:#557177}';
   var ALLOW = {}; ('fish fishes live raised captive bred wild caught tropical freshwater assorted mix mixed random color colors colour variety male female pair trio group juvenile adult baby small medium large xl xxl xs sm md lg inch in inches cm mm approx approximately tank cichlid tetra shrimp snail plant plants potted bunch stem stems portion bare rhizome catfish zebra tiger red blue green black white gold golden yellow orange pink purple silver albino blood pigeon dalmatian electric neon super').split(' ').forEach(function (w) { ALLOW[singular(w)] = 1; });
   delete ALLOW['tank'];
   var PLANT_OK = { on: 1, wood: 1, rock: 1, root: 1, mat: 1, mesh: 1 };
@@ -50,18 +51,20 @@
   function rng(a, u) { return typeof a === 'string' ? a.replace('-', '–') : (a[0] + '–' + a[1] + (u || '')); }
   function ph(e) { return typeof e.ph === 'string' ? e.ph.replace('-', '–') : e.ph[0].toFixed(1) + '–' + e.ph[1].toFixed(1); }
   function rows(e) {
-    if (e.kind === 'plant') return [['Light', e.light], ['CO₂', e.co2], ['Placement', e.placement], ['Height', e.height], ['Water', rng(e.temp, '°F') + ', pH ' + ph(e)], ['Difficulty', e.difficulty]];
-    return [['Geographic range', e.origin], ['Average adult size', e.size], ['Preferred water', rng(e.temp, '°F') + ', pH ' + ph(e)], ['Minimum tank size', e.tank + ' gallons'],
-      ['Temperament', e.temperament], ['Social behavior', e.social], ['Swim level', e.level], ['Difficulty', e.difficulty]];
+    // third item = key for the optional data-fields="size,water,tank" attribute
+    if (e.kind === 'plant') return [['Light', e.light, 'light'], ['CO₂', e.co2, 'co2'], ['Placement', e.placement, 'placement'], ['Height', e.height, 'height'], ['Water', rng(e.temp, '°F') + ', pH ' + ph(e), 'water'], ['Difficulty', e.difficulty, 'difficulty']];
+    return [['Geographic range', e.origin, 'range'], ['Average adult size', e.size, 'size'], ['Preferred water', rng(e.temp, '°F') + ', pH ' + ph(e), 'water'], ['Minimum tank size', e.tank + ' gallons', 'tank'],
+      ['Temperament', e.temperament, 'temperament'], ['Social behavior', e.social, 'social'], ['Swim level', e.level, 'level'], ['Difficulty', e.difficulty, 'difficulty']];
   }
   function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
 
   function render(host, e) {
-    var box = el('div', 'fwg-care');
+    var box = el('div', 'fwg-care' + (host.hasAttribute('data-compact') ? ' fwg-compact' : ''));
+    var want = (host.getAttribute('data-fields') || '').toLowerCase().split(/[\s,]+/).filter(Boolean);
     box.appendChild(el('h3', null, e.name + ' care facts'));
     box.appendChild(el('p', 'fwg-sci', e.sci));
     var dl = el('dl');
-    rows(e).forEach(function (r) { dl.appendChild(el('dt', null, r[0])); dl.appendChild(el('dd', null, String(r[1]).replace(/(\d)-(\d)/g, '$1–$2'))); });
+    rows(e).filter(function (r) { return !want.length || want.indexOf(r[2]) >= 0; }).forEach(function (r) { dl.appendChild(el('dt', null, r[0])); dl.appendChild(el('dd', null, String(r[1]).replace(/(\d)-(\d)/g, '$1–$2'))); });
     box.appendChild(dl);
     var p = el('p', 'fwg-more'), a = el('a', null, 'Read the full ' + e.name + ' care guide →');
     a.href = BASE + '/care/' + e.slug + '/?utm_source=embed&utm_medium=product-page&utm_campaign=' + encodeURIComponent(location.hostname);

@@ -1,5 +1,8 @@
 # Coverage: species Pet Zone sells that still lack a guide
 
+## 2026-12-22 update
+Guides: 700 (+0 new guides; 8 aliases from live Pet Zone slugs: least rasbora, beluga nerite, Ludwigia brevipes, Rotala Wayanad, red wag platy). Petzonesd sitemap reachable (products_3 sampled): livestock nearly all covered. Not guided, for Roger: Pao abei / red spot puffer (unsure of data), calico shrimp (morph unclear), Aridarum caulescens, Labisia, Saxifraga stolonifera, Drosera spatulata (bog/terrarium plants, not aquatic), clams (Corbicula/Batissa CA risk). Real photos: 27 of 700 (673 lack one). data.json 665 KB (over 400 KB line). Upgrade: /embed/ data-compact and data-fields options. Competitors: nothing new on TankBud.
+
 ## 2026-12-21 update
 Guides: 700 (+1: Microcarpaea minima; alias Atabapo pike cichlid -> pike cichlid). Petzonesd product sitemap WAS reachable today (www.petzonesd.com/xmlsitemap.php, products_1..3 on petzonesd.com); sampled ~150 live slugs from products_3: nearly all already covered. Still no guide/uncertain: Aciotis acuminifolia (plant), raccoon shrimp and golden dust shrimp (unclear morph names). Real photos: 27 of 700 (673 lack one). data.json ~665 KB raw (over 400 KB line). Audit: green terror and Texas cichlid min tank 90 gal. All QA suites green.
 

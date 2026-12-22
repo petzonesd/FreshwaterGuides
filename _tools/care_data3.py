@@ -630,7 +630,7 @@ MORE_ANIMALS += [
  A("pygmy-sunfish","Everglades Pygmy Sunfish","Elassoma evergladei","fish","Elassomatidae","Southeastern United States","1-1.5 in",(55,78),(5.5,7.5),10,"Peaceful, males spar mildly","Groups, one male per few females","Mid to bottom","Intermediate","Carnivore: live and frozen micro foods, baby brine shrimp, daphnia, tiny pellets","2-4 years",
   "A tiny, shy native fish whose males turn dark with blue-green sparkles in breeding color. It needs a small, heavily planted tank, cool to moderate temperatures and small live or frozen foods, and does best with other tiny, calm species.",
   ["Use a heavily planted tank with hiding places and leaf litter.","Provide live or frozen micro foods; many refuse dry foods.","Avoid big or boisterous tankmates; it is small and easily outcompeted."],aka=["pygmy sunfish","everglades pygmy sunfish","elassoma evergladei","elassoma","pygmy sun fish"]),
- A("giant-freshwater-prawn","Giant Freshwater Prawn","Macrobrachium rosenbergii","invert","Palaemonidae","Southeast Asia and the Indo-Pacific","6-10 in (males larger)",(72,84),(7.0,8.2),55,"Aggressive; eats small fish and shrimp","Solitary or lone male","Bottom","Intermediate","Omnivore: sinking pellets, shrimp pellets, vegetables, meaty frozen foods","2-4 years",
+ A("giant-freshwater-prawn","Giant Freshwater Prawn","Macrobrachium rosenbergii","invert","Palaemonidae","Southeast Asia and the Indo-Pacific","6-10 in (males larger)",(72,84),(7.0,8.2),75,"Aggressive; eats small fish and shrimp","Solitary or lone male","Bottom","Intermediate","Omnivore: sinking pellets, shrimp pellets, vegetables, meaty frozen foods","2-4 years",
   "A big, long-clawed prawn that looks like a lobster crossed with a shrimp. It is a hunter that will catch small fish and shrimp, can pinch, and needs a roomy tank with hiding places, hard water and a very tight lid. Males can fight each other.",
   ["Do not keep with shrimp, small fish or other prawns.","Use a secure lid; prawns climb and escape.","Provide caves and wood so molting prawns can hide."],aka=["giant freshwater prawn","macrobrachium rosenbergii","freshwater prawn","giant river prawn","blue lobster prawn","macrobrachium prawn","macrobrachium"]),
  A("hogchoker","Hogchoker (Freshwater Flounder)","Trinectes maculatus","fish","Achiridae","Atlantic and Gulf coasts of North America (coastal rivers and estuaries)","3-6 in",(65,78),(7.0,8.2),30,"Peaceful, may be shy","Solitary or small group","Bottom","Advanced","Carnivore: live or frozen blackworms, brine shrimp, small sinking foods; may need live food at first","4-8 years",
@@ -1815,3 +1815,11 @@ MORE_PLANTS += [
   ["Plant in very small tufts, a little apart, so light reaches the base.","Needs strong light and CO2 to stay low; trim often to keep the carpet from lifting.","Keep algae off the leaves with steady lighting and clean water."],aka=["microcarpaea minima","microcarpaea minima merrill","microcarpaea tissue culture"]),
 ]
 ALIAS_INTO.setdefault("pike-cichlid", []).extend(["atabapo pike cichlid","red atabapo pike cichlid"])
+
+# ---- Batch 2026-12-22 (aliases from live Pet Zone product slugs) ----
+ALIAS_INTO.setdefault("exclamation-point-rasbora", []).extend(["least rasbora","least rasbora boraras urophthalmoides"])
+ALIAS_INTO.setdefault("nerite-snail", []).extend(["beluga nerite","beluga nerite snail","neritina pulligera"])
+ALIAS_INTO.setdefault("ludwigia-repens", []).extend(["ludwigia brevipes","ludwigia brevipes bunch"])
+ALIAS_INTO.setdefault("rotala-varieties", []).extend(["rotala wayanad","rotala sp wayanad"])
+ALIAS_INTO.setdefault("platy", []).extend(["red wag platy","red wagtail platy","panda platy"])
+ALIAS_INTO["nerite-snail"].extend(["beluga nerite snail neritina pulligera"])
