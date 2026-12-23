@@ -550,3 +550,11 @@ NOTE: checked from general hobby knowledge (unattended).
 - giant-freshwater-prawn: min tank 55 -> 75 gal (6-10 in, territorial males, needs room and hiding places). Flag for Roger: confirm CA legality of Macrobrachium rosenbergii before selling.
 - pagoda-snail, banded-leporinus, fire-eel, pink-tail-chalceus, royal-farlowella, heterotis, clown-barb: ranges, sizes and scientific names checked, OK.
 Next up: remaining unaudited entries (saulosi-cichlid, redtail-splitfin, butterfly-goodeid, rosy-bitterling, compressiceps-cichlid ...).
+
+## 2026-12-23 (8 entries: saulosi-cichlid .. marisa-snail)
+NOTE: checked from general hobby knowledge (unattended).
+- butterfly-goodeid: size 3-4 -> 4-6 in, min tank 30 -> 40 gal (males can reach about 6 in, active and chase tankmates).
+- saulosi-cichlid, redtail-splitfin, rosy-bitterling, compressiceps-cichlid, brevis-shell-dweller, bumblebee-cichlid, maingano-cichlid, marisa-snail: ranges, sizes and scientific names checked, OK.
+- Flag for Roger: Marisa cornuarietis (giant ramshorn) is an invasive-species concern in several states; confirm California status before selling. Also confirm CA status of crayfish/"lobster" (Cherax) products.
+- Shrimp aliases fixed: snowball, blue velvet and golden back yellow are Neocaridina morphs, moved out of the Caridina guide (wrong water advice); ultra blue and bloody mary left unmatched (used for both genera).
+Next up: banded-sunfish, bluespotted-sunfish, pygmy-sunfish, hogchoker, gangetic-leaffish, mono-moony and the rest of the unaudited list.

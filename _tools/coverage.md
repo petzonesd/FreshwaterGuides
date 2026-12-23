@@ -1,5 +1,8 @@
 # Coverage: species Pet Zone sells that still lack a guide
 
+## 2026-12-23 update
+Guides: 700 (+0 new; 11 alias groups from live Pet Zone slugs: teardrop flounder, blue Philippine/Pinoy angelfish, orange sparkle medaka, ghost glass cat, pinocchio shrimp, fancy tiger shrimp, panda oranda/calico ryukin, rainbow vampire crab, figure 8 puffer). Sampled ~230 live slugs from products_1/products_3; ran 85 real titles through the matcher: 0 wrong matches. Fixed wrong shrimp aliases (snowball/blue velvet/golden back yellow are Neocaridina). Still unguided, for Roger: bullfrog tadpoles (invasive in CA, skipped), freshwater snowflake moray (Gymnothorax tile, brackish, unsure of data), curly que pistol shrimp (unclear species), red cherry tetra, Blue-eyed pleco, orange Venezuelan cory (morph unclear), Cherax crayfish/"lobsters" CA status. Real photos: 27 of 700 (673 lack one). data.json ~665 KB (over 400 KB line).
+
 ## 2026-12-22 update
 Guides: 700 (+0 new guides; 8 aliases from live Pet Zone slugs: least rasbora, beluga nerite, Ludwigia brevipes, Rotala Wayanad, red wag platy). Petzonesd sitemap reachable (products_3 sampled): livestock nearly all covered. Not guided, for Roger: Pao abei / red spot puffer (unsure of data), calico shrimp (morph unclear), Aridarum caulescens, Labisia, Saxifraga stolonifera, Drosera spatulata (bog/terrarium plants, not aquatic), clams (Corbicula/Batissa CA risk). Real photos: 27 of 700 (673 lack one). data.json 665 KB (over 400 KB line). Upgrade: /embed/ data-compact and data-fields options. Competitors: nothing new on TankBud.
 

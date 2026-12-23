@@ -564,7 +564,7 @@ MORE_ANIMALS += [
  A("redtail-splitfin","Redtail Splitfin","Xenotoca eiseni","fish","Goodeidae","Rio Ameca basin, western Mexico","3-4 in",(68,80),(7.0,8.2),30,"Peaceful but males can be pushy","Groups, more females than males","Mid","Intermediate","Omnivore: flakes, small pellets, frozen foods, algae and vegetable matter","3-5 years",
   "A hardy goodeid livebearer with a blue-black body and an orange-red tail on the males. It prefers hard, alkaline water and cooler tropical temperatures, and the young are born well developed.",
   ["Keep more females than males to spread out chasing.","Use hard water and avoid very warm temperatures.","Offer vegetable matter or algae; it grazes."],aka=["redtail goodeid","red tail splitfin","redtail splitfin goodeid","xenotoca eiseni","red tailed goodeid","goodeid redtail"]),
- A("butterfly-goodeid","Butterfly Goodeid","Ameca splendens","fish","Goodeidae","Rio Ameca basin, western Mexico","3-4 in",(68,80),(7.0,8.2),30,"Peaceful but fins may be nipped; males chase","Groups, more females than males","Mid","Intermediate","Omnivore: flakes, small pellets, frozen foods, algae and vegetable matter","3-5 years",
+ A("butterfly-goodeid","Butterfly Goodeid","Ameca splendens","fish","Goodeidae","Rio Ameca basin, western Mexico","4-6 in",(68,80),(7.0,8.2),40,"Peaceful but fins may be nipped; males chase","Groups, more females than males","Mid","Intermediate","Omnivore: flakes, small pellets, frozen foods, algae and vegetable matter","3-5 years",
   "A silvery, black-spotted livebearer whose males have a yellow-edged tail. It is a gentle fish that likes hard, alkaline water, and it may nibble the fins of slow, long-finned tankmates.",
   ["Use hard water and keep the tank cooler than a typical tropical setup.","Keep a group with more females than males.","Add vegetable foods or algae to the diet."],aka=["butterfly goodeids","butterfly splitfin","ameca splendens","angel fish goodeid","ameca"]),
  A("pagoda-snail","Pagoda Snail","Brotia pagodula","invert","Thiaridae","Thailand and Southeast Asia","1.5-2.5 in",(68,80),(6.5,8.0),10,"Peaceful","Groups","All levels","Beginner","Algae, biofilm, sinking pellets, blanched vegetables","3-5 years",
@@ -1823,3 +1823,18 @@ ALIAS_INTO.setdefault("ludwigia-repens", []).extend(["ludwigia brevipes","ludwig
 ALIAS_INTO.setdefault("rotala-varieties", []).extend(["rotala wayanad","rotala sp wayanad"])
 ALIAS_INTO.setdefault("platy", []).extend(["red wag platy","red wagtail platy","panda platy"])
 ALIAS_INTO["nerite-snail"].extend(["beluga nerite snail neritina pulligera"])
+
+# ---- Batch 2026-12-23 (aliases from live Pet Zone product slugs; ambiguous shrimp names moved/removed) ----
+# Snowball, blue velvet and golden back yellow are Neocaridina morphs (wide water range): moved out of caridina-shrimp.
+# "ultra blue" and "bloody mary" are used for both genera in the trade, so they are left unmatched on purpose.
+ALIAS_INTO.setdefault("neocaridina-color-shrimp", []).extend(["snowball shrimp","blue velvet shrimp","golden back yellow shrimp","yellow goldenback shrimp"])
+ALIAS_INTO.setdefault("hogchoker", []).extend(["teardrop flounder","teardrop flounder trinectes maculatus"])
+ALIAS_INTO.setdefault("angelfish", []).extend(["blue philippine angelfish","philippine blue angelfish","blue pinoy angelfish","pinoy angelfish"])
+ALIAS_INTO.setdefault("medaka", []).extend(["orange sparkle medaka","orange sparkle medaka ricefish"])
+ALIAS_INTO.setdefault("glass-catfish", []).extend(["ghost glass cat","ghost glass catfish","kryptopterus bicirrhis","ghost glass cat kryptopterus bicirrhis"])
+ALIAS_INTO.setdefault("red-nose-shrimp", []).extend(["pinocchio shrimp","pinocchio shrimp caridina gracilirostris"])
+ALIAS_INTO.setdefault("caridina-shrimp", []).extend(["black fancy tiger shrimp","red fancy tiger shrimp","fancy tiger shrimp","golden bee snow white shrimp","shadow panda shrimp black king kong blue body"])
+ALIAS_INTO.setdefault("fancy-goldfish", []).extend(["panda oranda goldfish","calico ryukin goldfish","fancy goldfish assorted","bi color oranda goldfish"])
+ALIAS_INTO.setdefault("freshwater-crab", []).extend(["rainbow vampire crab","rainbow vampire crab geosesarma rouxi"])
+ALIAS_INTO.setdefault("figure-8-puffer", []).extend(["figure 8 puffer xlarge","figure 8 puffer"])
+ALIAS_INTO.setdefault("denison-barb", []).extend(["roseline shark torpedo barb denison barb"])
