@@ -558,3 +558,9 @@ NOTE: checked from general hobby knowledge (unattended).
 - Flag for Roger: Marisa cornuarietis (giant ramshorn) is an invasive-species concern in several states; confirm California status before selling. Also confirm CA status of crayfish/"lobster" (Cherax) products.
 - Shrimp aliases fixed: snowball, blue velvet and golden back yellow are Neocaridina morphs, moved out of the Caridina guide (wrong water advice); ultra blue and bloody mary left unmatched (used for both genera).
 Next up: banded-sunfish, bluespotted-sunfish, pygmy-sunfish, hogchoker, gangetic-leaffish, mono-moony and the rest of the unaudited list.
+
+## 2026-12-24 (8 entries: banded-sunfish .. graceful-mudskipper)
+NOTE: checked from general hobby knowledge (unattended).
+- gangetic-leaffish: size 5-6 -> 6-8 in, min tank 30 -> 40 gal (ambush predator, can reach about 8 in).
+- banded-sunfish, bluespotted-sunfish, pygmy-sunfish, hogchoker, mono-moony, scat, graceful-mudskipper: ranges, sizes and scientific names checked, OK.
+Next up: pike-characin, wood-catfish, garra-gotyla, giant-cactus-pleco, stiphodon-goby, bladder-snail and the rest of the unaudited list.
