@@ -564,3 +564,8 @@ NOTE: checked from general hobby knowledge (unattended).
 - gangetic-leaffish: size 5-6 -> 6-8 in, min tank 30 -> 40 gal (ambush predator, can reach about 8 in).
 - banded-sunfish, bluespotted-sunfish, pygmy-sunfish, hogchoker, mono-moony, scat, graceful-mudskipper: ranges, sizes and scientific names checked, OK.
 Next up: pike-characin, wood-catfish, garra-gotyla, giant-cactus-pleco, stiphodon-goby, bladder-snail and the rest of the unaudited list.
+
+## 2026-12-25 (8 entries: pike-characin .. green-neon-tetra)
+NOTE: checked from general hobby knowledge (unattended).
+- pike-characin, wood-catfish, garra-gotyla, giant-cactus-pleco, stiphodon-goby, bladder-snail, black-neon-tetra, green-neon-tetra: ranges, sizes, scientific names OK; no changes.
+Next up: redtail-catfish, blue-acara, keyhole-cichlid and the rest of care_data3 in order.

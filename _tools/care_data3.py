@@ -1851,3 +1851,13 @@ MORE_ANIMALS += [
   "A predatory catfish with a huge mouth that can swallow fish almost its own length, which can injure it. Keep it alone or only with fish too large to swallow, in a long tank with dim light and plenty of cover.",
   ["Never keep with fish that fit in its mouth, even if they seem too big.","Feed in the evening; it hunts by ambush.","Provide caves and driftwood and a tight lid."],aka=["gulper catfish","asterophysus batrachus","gulper cat"]),
 ]
+
+# ---- Batch 2026-12-25 (rare loaches from live Pet Zone product slugs) ----
+MORE_ANIMALS += [
+ A("kubotai-loach","Kubotai Loach (Burmese Border Loach)","Botia kubotai","fish","Botiidae","Myanmar and western Thailand, Southeast Asia","3.5-4 in",(75,82),(6.0,7.5),30,"Peaceful to semi-aggressive, active","Groups of 5+","Bottom to mid","Intermediate","Omnivore: sinking pellets, frozen bloodworms and brine shrimp, small snails, blanched vegetables","8-10 years",
+  "A small, patterned loach with a lively, social personality. It is a different fish from the kubotai rasbora even though the names look alike. Keep a group on smooth sand or fine gravel with caves and driftwood, and watch fin-nipping if the group is too small.",
+  ["Keep five or more so they spread their chasing around.","Provide caves, wood and a sand or smooth gravel bottom.","Can eat small snails and may nip slow, long-finned fish."],aka=["kubotai loach","burmese border loach","botia kubotai","kubotai botia","burmese border botia"]),
+ A("pakistani-loach","Pakistani Loach (Reticulated Loach)","Botia lohachata","fish","Botiidae","Northern India, Pakistan and Bangladesh","3.5-4 in",(75,85),(6.5,7.8),40,"Semi-aggressive, active","Groups of 5+","Bottom to mid","Intermediate","Omnivore: sinking pellets, frozen foods, small snails, blanched vegetables","8-10 years",
+  "A marbled, silver-and-brown loach that is active and social. It does best in a group in a long tank with sand, caves and good flow. It can be pushy with shy tankmates, so choose fish that are not delicate or slow.",
+  ["Keep five or more together.","Provide caves, rocks or wood and a soft bottom.","Will eat small snails; do not keep with tiny shrimp or fry."],aka=["pakistani loach","reticulated loach","reticulated botia","botia lohachata","pakistani botia"]),
+]

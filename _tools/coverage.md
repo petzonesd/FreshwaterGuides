@@ -1,5 +1,8 @@
 # Coverage: species Pet Zone sells that still lack a guide
 
+## 2026-12-25 update
+Guides: 705 (+2: Kubotai/Burmese border loach, Pakistani/reticulated loach). products_2 sitemap sampled (~250 live slugs, mid-to-end): nearly all already covered; matcher cross-check of slugs done. Not guided (unsure of species/data, for Roger): UFO loach, rosy neon barb, white-tip shark catfish, round nose whale fish, fire-eyed loach, candy cane tetra, tibee shrimp (Caridina hybrid line, genus unclear), porkchop rasbora, reed tetra, giant hair grass (species unclear). Real photos: 27 of 705 (678 lack one). data.json ~670 KB (over 400 KB line).
+
 ## 2026-12-24 update
 Guides: 703 (+3: Opae Ula / Hawaiian red shrimp (brackish), Caudopunctatus cichlid, Gulper catfish). Petzonesd products_2 sitemap reachable (about 58% read, ~180 live slugs checked): nearly all covered. Not guided (unsure of species/data, for Roger): drapefin barb, redtail Khasi garra, aluminum catfish (Chrysichthys), long-snouted pipefish, butterfly goby/leaf goblinfish, short-nose algae shrimp, whisker shrimp, goonch catfish (giant), freshwater lionfish, samurai gourami, slender tetra, toucan tetra, yellow phantom tetra, reed tetra, porkchop rasbora, volcano rasbora, black tiger badis, UFO loach, white-tip shark catfish, chopstick snail, rhombo snakeskin barb, striped glass cat (K. macrocephalus), water mimosa/sensitive plant floater (invasive risk, CA unknown). Real photos: 27 of 703 (676 lack one). data.json ~667 KB (over 400 KB line).
 
