@@ -1861,3 +1861,8 @@ MORE_ANIMALS += [
   "A marbled, silver-and-brown loach that is active and social. It does best in a group in a long tank with sand, caves and good flow. It can be pushy with shy tankmates, so choose fish that are not delicate or slow.",
   ["Keep five or more together.","Provide caves, rocks or wood and a soft bottom.","Will eat small snails; do not keep with tiny shrimp or fry."],aka=["pakistani loach","reticulated loach","reticulated botia","botia lohachata","pakistani botia"]),
 ]
+
+# ---- 2026-12-26 aliases (store wording) ----
+ALIAS_INTO.setdefault("tiger-barb", []).extend(["sumatra barb","sumatra barbs"])
+ALIAS_INTO.setdefault("caridina-shrimp", []).extend(["bee shrimp","bee shrimps","taiwan bee shrimp"])
+ALIAS_INTO.setdefault("kubotai-rasbora", []).extend(["neon green rasbora","neon green rasboras"])

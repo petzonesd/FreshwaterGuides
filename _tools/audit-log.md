@@ -569,3 +569,8 @@ Next up: pike-characin, wood-catfish, garra-gotyla, giant-cactus-pleco, stiphodo
 NOTE: checked from general hobby knowledge (unattended).
 - pike-characin, wood-catfish, garra-gotyla, giant-cactus-pleco, stiphodon-goby, bladder-snail, black-neon-tetra, green-neon-tetra: ranges, sizes, scientific names OK; no changes.
 Next up: redtail-catfish, blue-acara, keyhole-cichlid and the rest of care_data3 in order.
+
+## 2026-12-26 (8 entries: redtail-catfish .. pearl-danio)
+NOTE: checked from general hobby knowledge (unattended).
+- redtail-catfish, ghost-shrimp, emerald-catfish, dwarf-neon-rainbowfish, blue-acara, keyhole-cichlid, sparkling-gourami, pearl-danio: ranges, sizes, scientific names checked, OK; no changes. (Emerald catfish is now often listed as Corydoras splendens; name kept, alias already present.)
+Next up: red-eye-tetra, checker-barb, columbian-tetra, rosy-tetra, ruby-tetra, gold-tetra and the rest of care_data3 in order.

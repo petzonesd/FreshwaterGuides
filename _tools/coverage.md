@@ -1,5 +1,8 @@
 # Coverage: species Pet Zone sells that still lack a guide
 
+## 2026-12-26 update
+Guides: 705 (+0 new; 3 alias groups: Sumatra barb -> tiger barb, bee shrimp -> Caridina guide, neon green rasbora -> Kubotai rasbora). Petzonesd sitemap WebFetch blocked again (permission unanswered); ran ~300 common and scientific names against data.json: staples saturated, remaining gaps are rare or legality-unclear. For Roger (CA legality or data unsure, not guided): wolf fish/trahira (Hoplias), Surinam toad (Pipa), emperor/crocodile newts (Tylototriton), snakeheads and piranhas (restricted in California, never add), marbled crayfish (banned/invasive), topmouth gudgeon (invasive), Columbian shark (brackish Ariopsis, unsure). Real photos: 27 of 705 (678 lack one). data.json ~672 KB raw (over 400 KB line; ~146 KB gzipped).
+
 ## 2026-12-25 update
 Guides: 705 (+2: Kubotai/Burmese border loach, Pakistani/reticulated loach). products_2 sitemap sampled (~250 live slugs, mid-to-end): nearly all already covered; matcher cross-check of slugs done. Not guided (unsure of species/data, for Roger): UFO loach, rosy neon barb, white-tip shark catfish, round nose whale fish, fire-eyed loach, candy cane tetra, tibee shrimp (Caridina hybrid line, genus unclear), porkchop rasbora, reed tetra, giant hair grass (species unclear). Real photos: 27 of 705 (678 lack one). data.json ~670 KB (over 400 KB line).
 

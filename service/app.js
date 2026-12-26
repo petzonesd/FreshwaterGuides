@@ -76,6 +76,17 @@
     var c = by(S.clients, v.clientId), t = v.tankId ? by(S.tanks, v.tankId) : null;
     return { t: 'report', biz: bizShare(false), client: c ? c.name : '', tank: t ? t.name : '', gallons: t ? t.gallons : '', date: v.date, done: v.done || [], tests: v.tests || {}, work: v.work || '', notes: v.notes || '', next: v.next || '' };
   }
+  function statementHtml(c) {
+    var esc = function (x) { return String(x == null ? '' : x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); };
+    var t0 = todayS(), b = S.biz, invs = S.invoices.filter(function (i) { return i.clientId === c.id && i.status !== 'draft'; }).sort(function (a, z) { return a.date < z.date ? -1 : 1; });
+    var open = 0, rows = invs.map(function (i) {
+      var tot = invTotals(i).total, late = i.status === 'sent' && i.due && i.due < t0; if (i.status === 'sent') open += tot;
+      return '<tr><td>' + esc(i.no) + '</td><td>' + esc(fmt(i.date)) + '</td><td>' + esc(fmt(i.due)) + '</td><td>' + esc(i.status === 'paid' ? 'Paid' + (i.paidDate ? ' ' + fmt(i.paidDate) : '') : (late ? 'Overdue' : 'Open')) + '</td><td class="r">' + money(tot) + '</td></tr>';
+    }).join('');
+    return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Statement - ' + esc(c.name) + '</title><style>body{font:15px/1.5 system-ui,sans-serif;max-width:720px;margin:24px auto;padding:0 16px;color:#111}h1{font-size:22px;margin:0 0 4px}table{width:100%;border-collapse:collapse;margin:16px 0}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #ccc}.r{text-align:right}.bal{font-size:20px;font-weight:700}small{color:#555}@media print{button{display:none}}</style></head><body><button onclick="window.print()">Print or save as PDF</button><h1>Account statement</h1><p><strong>' + esc(b.name || 'Aquarium service') + '</strong><br>' + esc(b.contact) + ' ' + esc(b.phone) + ' ' + esc(b.email) + '</p><p>For: <strong>' + esc(c.name) + '</strong><br>Date: ' + esc(fmt(t0)) + '</p>' +
+      (invs.length ? '<table><thead><tr><th>Invoice</th><th>Date</th><th>Due</th><th>Status</th><th class="r">Amount</th></tr></thead><tbody>' + rows + '</tbody></table>' : '<p>No invoices have been sent to this client yet.</p>') +
+      '<p class="bal">Balance due: ' + money(open) + '</p><p><small>Made with the Freshwater Guides service toolkit.</small></p></body></html>';
+  }
   function invTotals(inv) { var sub = 0; (inv.items || []).forEach(function (i) { sub += (Number(i.qty) || 0) * (Number(i.price) || 0); }); var tax = sub * (Number(inv.taxRate) || 0) / 100; return { sub: sub, tax: tax, total: sub + tax }; }
   function invPayload(inv) {
     var c = by(S.clients, inv.clientId);
@@ -155,6 +166,7 @@
       S.tanks.push(t); save(); ui.tankId = t.id; render();
     }, 'primary')].concat(tanks.map(function (t) { return h('button', { type: 'button', class: 'sitem inline' + (ui.tankId === t.id ? ' on' : ''), on: { click: function () { ui.tankId = ui.tankId === t.id ? null : t.id; render(); } } }, [t.name + (t.gallons ? ' · ' + t.gallons + ' gal' : '')]); }))));
     if (ui.tankId && by(S.tanks, ui.tankId) && by(S.tanks, ui.tankId).clientId === c.id) f.appendChild(tankForm(by(S.tanks, ui.tankId)));
+    f.appendChild(h('p', null, [btn('Print account statement', function () { var u = URL.createObjectURL(new Blob([statementHtml(c)], { type: 'text/html' })); window.open(u, '_blank', 'noopener'); })]));
     f.appendChild(h('p', null, [btn('Delete this client and their tanks', function () {
       if (!confirm('Delete ' + c.name + ' and all their tanks? Invoices and reports already saved stay in your records.')) return;
       S.tanks = S.tanks.filter(function (t) { return t.clientId !== c.id; }); S.clients = S.clients.filter(function (x) { return x.id !== c.id; }); ui.clientId = null; ui.tankId = null; save(); render();

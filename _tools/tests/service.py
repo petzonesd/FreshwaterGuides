@@ -42,6 +42,13 @@ with sync_playwright() as p:
     with pg.expect_download() as dl: pg.click('button:has-text("Export CSV")')
     csvt=open(dl.value.path()).read()
     chk(csvt.startswith('Invoice,Client,Date') and 'Smith' in csvt and len(csvt.strip().splitlines())==2,'invoice csv export '+csvt[:80])
+    # account statement (invoice made sent first)
+    st=json.loads(pg.evaluate("localStorage.getItem('fwg-service-v1')"));st['invoices'][0]['status']='sent'
+    pg.evaluate("s=>localStorage.setItem('fwg-service-v1',s)",json.dumps(st));pg.reload();pg.wait_for_timeout(300)
+    tab('Clients and tanks');pg.click('button.sitem:has-text("Smith")')
+    with ctx.expect_page() as npi: pg.click('button:has-text("Print account statement")')
+    sp=npi.value;sp.wait_for_timeout(300);stt=sp.inner_text('body')
+    chk('Balance due: $54.00' in stt and 'Smith' in stt and 'Test Aquatics' in stt,'statement content '+stt[:200]);sp.close()
     # visit + share
     tab('Visit report');pg.click('button:has-text("Save only")');pg.wait_for_timeout(200)
     st=json.loads(pg.evaluate("localStorage.getItem('fwg-service-v1')"));chk(len(st['visits'])==1,'visit saved')
