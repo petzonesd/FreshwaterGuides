@@ -1866,3 +1866,15 @@ MORE_ANIMALS += [
 ALIAS_INTO.setdefault("tiger-barb", []).extend(["sumatra barb","sumatra barbs"])
 ALIAS_INTO.setdefault("caridina-shrimp", []).extend(["bee shrimp","bee shrimps","taiwan bee shrimp"])
 ALIAS_INTO.setdefault("kubotai-rasbora", []).extend(["neon green rasbora","neon green rasboras"])
+
+# ---- 2026-12-26 batch (figures cross-checked against Seriously Fish and FishBase) ----
+MORE_ANIMALS += [
+ A("payara","Payara (Sabertooth Characin)","Hydrolycus scomberoides","fish","Cynodontidae","Amazon basin, South America","12-20+ in",(75,82),(6.0,8.0),320,"Predatory, eats fish, jumps","Solitary or small groups in very large tanks","Mid to upper","Advanced","Carnivore: whole fish, frozen fish; newly imported fish often refuse anything but live fish","Not well documented",
+  "A dramatic predator with two long fangs and a silvery body, often sold small and cute. Even at its smaller aquarium sizes it is a huge-tank fish: hobby references suggest a tank at least about 7 feet long, very strong filtration, and a tight lid because it jumps. It is sensitive to dirty water, so weekly large water changes matter.",
+  ["Plan for a tank 7 feet long or longer before buying one.","Keep only with large, non-aggressive fish; anything small is food.","Use a very tight lid and keep the water very clean."],aka=["payara","sabertooth payara","saber tooth payara","saber-tooth payara","sabretooth tetra","vampire tetra","hydrolycus scomberoides","payara vampire tetra","sabertooth characin","saber tooth characin"]),
+ A("golden-mahseer","Golden Mahseer","Tor putitora","fish","Cyprinidae","Himalayan foothills rivers: Pakistan, India, Nepal, Bhutan, Bangladesh and Myanmar","3-6+ ft (wild fish reach 6 ft or more)",(64,78),(7.0,8.0),1000,"Active, peaceful but outgrows tankmates","Small groups in very large systems","Mid to upper","Advanced","Omnivore: sinking pellets, fish, shrimp, vegetables","15+ years",
+  "A powerful river fish from the foothills of the Himalayas, sold as an attractive gold juvenile. It grows very large and needs cool, well-oxygenated, fast-moving water and a pond-sized setup, so it suits only keepers with a very large system. It is an endangered species in the wild.",
+  ["Do not buy without a plan for a pond or a very large tank.","Needs strong current and high oxygen.","Prefers cooler water than most tropical fish."],aka=["golden mahseer","gold mahseer","putitor mahseer","tor putitora","golden mahseer tor putitora","gold mahseer golden mahseer tor putitora"]),
+]
+ALIAS_INTO.setdefault("betta", []).extend(["dragon scale halfmoon","marble half moon","metallic bi color halfmoon","giant breed halfmoon"])
+ALIAS_INTO.setdefault("rotala-varieties", []).extend(["nanjenshan","nanjenshan loose plant"])
