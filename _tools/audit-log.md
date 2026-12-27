@@ -575,3 +575,8 @@ NOTE: checked from general hobby knowledge (unattended).
 - redtail-catfish, ghost-shrimp, emerald-catfish, dwarf-neon-rainbowfish, blue-acara, keyhole-cichlid, sparkling-gourami, pearl-danio: ranges, sizes, scientific names checked, OK; no changes. (Emerald catfish is now often listed as Corydoras splendens; name kept, alias already present.)
 Next up: red-eye-tetra, checker-barb, columbian-tetra, rosy-tetra, ruby-tetra, gold-tetra and the rest of care_data3 in order.
 - New 2026-12-26: payara (Seriously Fish: 12 in SL in aquarium, 75-82F, pH 6-8, min ~312 gal; wild fish far larger) and golden mahseer (FishBase: 13-30C, pH 7.4-8, grows to 6 ft+, Endangered) checked against sources at creation.
+
+## 2026-12-27 (8 entries: red-eye-tetra .. five-banded-barb)
+NOTE: checked from general hobby knowledge (unattended).
+- red-eye-tetra, checker-barb, columbian-tetra, rosy-tetra, ruby-tetra, gold-tetra, glowlight-danio, five-banded-barb: ranges, sizes, scientific names checked, OK; no changes.
+Next up: glass-catfish, upside-down-catfish, bumblebee-catfish, sailfin-pleco and the rest of care_data3 in order.

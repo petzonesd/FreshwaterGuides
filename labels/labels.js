@@ -149,8 +149,9 @@
     wrap.innerHTML = q.createSvgTag({ cellSize: 1, margin: 3, scalable: true });
     return wrap;
   }
-  function careUrl(e) {
+  function careUrl(e, short) {
     var loc = $('loc').value;
+    if (short) return BASE + '/care/' + e.slug + '/?utm_source=label';
     return BASE + '/care/' + e.slug + '/?utm_source=label&utm_medium=qr' + (loc ? '&loc=' + loc : '');
   }
   function storeLines() {
@@ -184,6 +185,18 @@
         r.price ? h('div', { class: 'lbl-price', text: r.price }) : null
       ]),
       h('div', { class: 'lbl-qr' }, [qrSvg(careUrl(e)), h('div', { class: 'lbl-scan', text: 'Scan for care guide' })])
+    ]);
+  }
+  function mini(r) {
+    var e = r.e;
+    var meta = e.kind === 'plant' ? (e.light + ' light') : ('Min. ' + e.tank + ' gal · ' + tempS(e));
+    return h('div', { class: 'lbl mini' }, [
+      h('div', { class: 'lbl-text' }, [
+        h('div', { class: 'lbl-name', text: r.name }),
+        h('div', { class: 'lbl-line', text: fix(meta) }),
+        r.price ? h('div', { class: 'lbl-price', text: r.price }) : null
+      ]),
+      h('div', { class: 'lbl-qr' }, [qrSvg(careUrl(e, true))])
     ]);
   }
   function large(r) {
@@ -254,6 +267,7 @@
     function chunk(arr, n) { var o = []; for (var i = 0; i < arr.length; i += n) o.push(arr.slice(i, i + n)); return o; }
     function expand(fn) { var o = []; rows.forEach(function (r) { for (var c = 0; c < r.copies; c++) o.push(fn(r)); }); return o; }
     if (types.indexOf('small') >= 0) chunk(expand(small), 10).forEach(function (c) { root.appendChild(page('p-small', c)); });
+    if (types.indexOf('mini') >= 0) chunk(expand(mini), 30).forEach(function (c) { root.appendChild(page('p-mini', c)); });
     if (types.indexOf('large') >= 0) chunk(expand(large), 6).forEach(function (c) { root.appendChild(page('p-large', c)); });
     if (types.indexOf('sheet') >= 0) chunk(expand(sheet), 2).forEach(function (c) { root.appendChild(page('p-sheet', c)); });
     if (types.indexOf('sign') >= 0) root.appendChild(page('p-sign', [sign()]));

@@ -30,6 +30,7 @@
 .pg.p-small{grid-template-columns:repeat(2,3.5in);grid-auto-rows:2in;justify-content:center}
 .pg.p-large{grid-template-columns:repeat(2,4in);grid-auto-rows:3in;justify-content:center}
 .pg.p-sheet{width:11in;height:8.5in;display:grid;grid-template-columns:5.5in 5.5in}
+.pg.p-mini{width:8in;min-height:10.5in;padding:.25in 0 0;box-sizing:border-box;display:grid;grid-template-columns:repeat(3,2.6in);column-gap:.1in;grid-auto-rows:1in;justify-content:center;align-content:start}
 .pg.p-sign{width:8in;min-height:10.5in;display:grid;place-items:center}
 
 /* ---------- label bodies ---------- */
@@ -47,6 +48,11 @@
 .lbl.small .lbl-price{margin-top:.05in}
 .lbl.small .lbl-qr{align-self:end;width:.95in}
 
+.lbl.mini{display:grid;grid-template-columns:1fr .86in;gap:.05in;padding:.05in .08in;align-items:center}
+.lbl.mini .lbl-name{font-size:10pt;line-height:1.1;max-height:.4in;overflow:hidden}
+.lbl.mini .lbl-line{font-size:6.5pt;line-height:1.25;color:#557177;margin-top:.02in}
+.lbl.mini .lbl-price{font-size:11pt;margin-top:.02in}
+.lbl.mini .lbl-qr{width:.86in}
 .lbl.large{padding:.14in .18in;display:flex;flex-direction:column}
 .lbl.large .lbl-head{display:flex;justify-content:space-between;align-items:baseline}
 .lbl.large .lbl-body{display:grid;grid-template-columns:1fr 1.15in;gap:.12in;margin-top:.05in;flex:1}
@@ -86,6 +92,7 @@
   .pg{border:0;box-shadow:none;margin:0;break-after:page;page-break-after:always}
   .pg:last-child{break-after:auto;page-break-after:auto}
   .pg.p-small,.pg.p-large{width:8in;min-height:0;height:10.5in}
+  .pg.p-mini{width:8in;min-height:0;height:10.5in}
   .pg.p-sheet{page:land;width:11in;height:8.5in}
   .pg.p-sign{height:10.5in;min-height:0}
   .lbl{border:1px dashed #cfcfcf}
