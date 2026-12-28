@@ -1878,3 +1878,9 @@ MORE_ANIMALS += [
 ]
 ALIAS_INTO.setdefault("betta", []).extend(["dragon scale halfmoon","marble half moon","metallic bi color halfmoon","giant breed halfmoon"])
 ALIAS_INTO.setdefault("rotala-varieties", []).extend(["nanjenshan","nanjenshan loose plant"])
+
+# ---- 2026-12-28 aliases (live Pet Zone slugs) ----
+ALIAS_INTO.setdefault("caridina-shrimp", []).extend(["tibee shrimp","red tibee shrimp","black tibee shrimp"])
+ALIAS_INTO.setdefault("koi", []).extend(["black koi"])
+ALIAS_INTO.setdefault("dwarf-baby-tears", []).extend(["dwarf baby tears"])
+ALIAS_INTO.setdefault("peacock-eel", []).extend(["lesser spiny eel","macrognathus aculeatus"])

@@ -174,6 +174,23 @@ def photo_url(slug, size="800x800"):
     path = PH["items"].get(slug)
     return PH["base"].format(size=size, path=path) if path else None
 
+def faq_items(e):
+    """Original Q&A built only from the guide's own data fields, so every answer matches the facts table."""
+    if e["kind"] == "plant":
+        return []
+    n = e["name"]
+    items = [
+        (f"How big does a {n} get?", f"A full-grown {n} reaches about {e['size']}."),
+        (f"What size tank does a {n} need?", f"Plan on at least {e['tank']} gallons. A larger tank is easier to keep stable, and groups or extra tankmates need more room."),
+        (f"What temperature and pH does a {n} need?", f"Keep the water at {temp_s(e)} with a pH of {e['ph'][0]} to {e['ph'][1]}. Change water conditions slowly."),
+        (f"What does a {n} eat?", f"{e['diet'].rstrip('.')}."),
+        (f"Who can live with a {n}?", f"Temperament: {e['temperament'].lower()}. Social needs: {e['social'].lower()}. Check any tankmate's size and temperature range against this guide, before you buy."),
+    ]
+    life = str(e.get("life", "")).strip()
+    if life and not life.lower().startswith("not"):
+        items.insert(3, (f"How long does a {n} live?", f"With good care, about {life}."))
+    return items
+
 def page_for(e, by_slug):
     path = f"/care/{e['slug']}/"
     title, desc = title_for(e), desc_for(e)
@@ -187,8 +204,13 @@ def page_for(e, by_slug):
         {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
         {"@type": "ListItem", "position": 2, "name": "Care Guides", "item": BASE + "/care/"},
         {"@type": "ListItem", "position": 3, "name": e["name"], "item": BASE + path}]}
+    faq = faq_items(e)
     extra = (f'<script type="application/ld+json">{json.dumps(ld)}</script>\n'
              f'<script type="application/ld+json">{json.dumps(bc)}</script>')
+    if faq:
+        fld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
+        extra += f'\n<script type="application/ld+json">{json.dumps(fld)}</script>'
     out = [head(title, desc, path, extra, image=photo_url(e["slug"])), HEAD_NAV, '<main id="main">\n<div class="container narrow article">']
     out.append(f'<p class="breadcrumb"><a href="/">Home</a> / <a href="/care/">Care Guides</a> / {E(e["name"])}</p>')
     out.append(f'<h1>{E(e["name"])} Care Guide</h1>')
@@ -217,6 +239,10 @@ def page_for(e, by_slug):
         out.append('<p>Make sure your tank is cycled (<a href="/guides/cycle-a-fish-tank/">how to cycle a tank</a>), check your numbers with the <a href="/guides/water-parameters-testing/">water testing guide</a>, and use the <a href="/guides/freshwater-fish-compatibility/">compatibility guide</a> to check tankmates. These are general ranges; individual fish and local water vary.</p>')
         if e["slug"] in ("fancy-goldfish", "comet-goldfish", "koi"):
             out.append('<p>Thinking about keeping goldfish or koi with tropical fish? Read our <a href="/guides/goldfish-vs-tropical-fish/">goldfish vs. tropical fish guide</a> first — the two need different water temperatures and very different filtration, so they almost never belong in the same tank.</p>')
+    if faq:
+        out.append('<h2>Frequently asked questions</h2>')
+        out.append("".join(f"<h3>{E(q)}</h3><p>{E(a)}</p>" for q, a in faq))
+        out.append('<p>More on tankmates: <a href="/guides/freshwater-fish-compatibility/">freshwater fish compatibility guide</a> and the <a href="/care/compare/">fit check tool</a>.</p>')
     out.append(store_block())
     rel = [x for x in by_slug.values() if x["slug"] != e["slug"] and x["family"] == e["family"]]
     rel += [x for x in by_slug.values() if x["slug"] != e["slug"] and x["kind"] == e["kind"] and x not in rel]

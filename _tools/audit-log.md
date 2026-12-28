@@ -580,3 +580,8 @@ Next up: red-eye-tetra, checker-barb, columbian-tetra, rosy-tetra, ruby-tetra, g
 NOTE: checked from general hobby knowledge (unattended).
 - red-eye-tetra, checker-barb, columbian-tetra, rosy-tetra, ruby-tetra, gold-tetra, glowlight-danio, five-banded-barb: ranges, sizes, scientific names checked, OK; no changes.
 Next up: glass-catfish, upside-down-catfish, bumblebee-catfish, sailfin-pleco and the rest of care_data3 in order.
+
+## 2026-12-28 (8 entries: glass-catfish .. kissing-gourami)
+NOTE: checked from general hobby knowledge (unattended).
+- glass-catfish, upside-down-catfish, bumblebee-catfish, festivum-cichlid, green-terror, sailfin-pleco, rubber-lip-pleco, kissing-gourami: ranges, sizes, scientific names checked, OK; no changes.
+Next up: continue care_data3 in order after kissing-gourami.
