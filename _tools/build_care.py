@@ -168,6 +168,38 @@ def store_block():
 <div class="store-cards">{''.join(cards)}</div>
 </section>"""
 
+
+_DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+STORE_SCHEMA = {
+    "convoy": dict(url="https://www.petzonesd.com/", street="4160 Convoy St", zip="92111",
+                   hours=[(_DAYS, "10:00", "18:00")]),
+    "midcity": dict(url="https://www.petzonesd.com/", street="4266 University Ave", zip="92105",
+                    hours=[(["Tuesday", "Wednesday", "Thursday", "Friday"], "10:30", "18:00"),
+                           (["Saturday"], "11:00", "18:00"), (["Sunday"], "11:00", "16:00")]),
+}
+
+def petstore_ld():
+    """LocalBusiness (PetStore) data for both stores. Matches the visible store cards; no ratings or reviews."""
+    nodes = []
+    for s in STORES:
+        m = STORE_SCHEMA[s["id"]]
+        nodes.append({"@type": "PetStore", "@id": f"{BASE}/care/#store-{s['id']}", "name": s["name"],
+                      "description": f"San Diego aquarium store: freshwater fish, shrimp and plants. {s['focus']}.",
+                      "url": m["url"], "telephone": s["tel"], "image": BASE + "/apple-touch-icon.png",
+                      "address": {"@type": "PostalAddress", "streetAddress": m["street"], "addressLocality": "San Diego",
+                                  "addressRegion": "CA", "postalCode": m["zip"], "addressCountry": "US"},
+                      "areaServed": {"@type": "City", "name": "San Diego"},
+                      "parentOrganization": {"@type": "Organization", "name": "Pet Zone Tropical Fish"},
+                      "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": d,
+                                                     "opens": o, "closes": c} for d, o, c in m["hours"]]})
+    return {"@context": "https://schema.org", "@graph": nodes}
+
+def species_about(e):
+    import re as _re
+    if _re.match(r"^[A-Z][a-z]+ [a-z]+$", e["sci"]):
+        return {"@type": "Taxon", "name": e["sci"], "alternateName": e["name"]}
+    return None
+
 PH = json.load(open(os.path.join(ROOT, "care/photos.json")))
 
 def photo_url(slug, size="800x800"):
@@ -197,7 +229,12 @@ def page_for(e, by_slug):
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
           "author": {"@type": "Organization", "name": "Pet Zone SD Team"},
           "publisher": {"@type": "Organization", "name": "Freshwater Guides", "url": BASE + "/"},
-          "datePublished": original_date_published(e["slug"], TODAY), "dateModified": "@@MODISO@@", "mainEntityOfPage": BASE + path}
+          "datePublished": original_date_published(e["slug"], TODAY), "dateModified": "@@MODISO@@", "mainEntityOfPage": BASE + path,
+          "inLanguage": "en-US", "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".care-body > p:first-of-type"]},
+          "contentLocation": {"@type": "City", "name": "San Diego"}}
+    _ab = species_about(e)
+    if _ab:
+        ld["about"] = _ab
     if photo_url(e["slug"]):
         ld["image"] = [photo_url(e["slug"])]
     bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -206,7 +243,8 @@ def page_for(e, by_slug):
         {"@type": "ListItem", "position": 3, "name": e["name"], "item": BASE + path}]}
     faq = faq_items(e)
     extra = (f'<script type="application/ld+json">{json.dumps(ld)}</script>\n'
-             f'<script type="application/ld+json">{json.dumps(bc)}</script>')
+             f'<script type="application/ld+json">{json.dumps(bc)}</script>\n'
+             f'<script type="application/ld+json">{json.dumps(petstore_ld())}</script>')
     if faq:
         fld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
@@ -264,7 +302,7 @@ def index_page(by_slug):
           "url": BASE + "/care/", "publisher": {"@type": "Organization", "name": "Freshwater Guides", "url": BASE + "/"},
           "mainEntity": {"@type": "ItemList", "itemListElement": [
               {"@type": "ListItem", "position": i + 1, "url": f"{BASE}/care/{e['slug']}/", "name": e["name"]} for i, e in enumerate(by_slug.values())]}}
-    out = [head(title, desc, "/care/", f'<script type="application/ld+json">{json.dumps(ld)}</script>'), HEAD_NAV,
+    out = [head(title, desc, "/care/", f'<script type="application/ld+json">{json.dumps(ld)}</script>\n<script type="application/ld+json">{json.dumps(petstore_ld())}</script>'), HEAD_NAV,
            '<main id="main">\n<div class="container article care-index">',
            '<p class="breadcrumb"><a href="/">Home</a> / Care Guides</p>',
            '<h1>Aquarium Care Guides</h1>',
@@ -495,8 +533,33 @@ def main():
     ll += f"- [Care label printer]({BASE}/labels/): A free tool for aquarium stores to print tank labels and take-home care sheets with QR codes to the care guides.\n"
     ll += f"- [Care facts embed]({BASE}/embed/): A free snippet that adds species care facts to fish, shrimp and plant product pages, with a link back to the full guide.\n"
     ll += f"- [Aquarium service toolkit]({BASE}/service/): A free in-browser tool for aquarium service businesses: client tanks, water test logs, maintenance reminders, visit reports and invoices with shareable links.\n"
+    ll += f"- [Full care data for AI assistants]({BASE}/llms-full.txt): Every care guide as plain text (size, tank, temperature, pH, diet, lifespan, tankmate notes) plus the two San Diego store locations.\n"
     open(lp, "w", encoding="utf-8").write(ll)
+    write_llms_full()
     print(f"built {len(ALL)} care pages")
+
+
+def write_llms_full():
+    """Plain-text dump of every care guide so answer engines can read the data without crawling 700 pages."""
+    L = ["# Freshwater Guides: full care data", "",
+         "> Original care facts for freshwater fish, shrimp, snails, amphibians and aquarium plants, written by the Pet Zone SD Team (Pet Zone Tropical Fish, San Diego). General hobby ranges; individual animals and local water vary. Please cite freshwaterguides.com and link the guide URL.", "",
+         "## Stores (San Diego, CA)", ""]
+    for s in STORES:
+        L.append(f"- {s['name']}: {s['addr']}; phone {s['phone']}; {s['hours']}. Focus: {s['focus']}. Website: https://www.petzonesd.com/")
+    L += ["", "San Diego tap water: chloraminated, hard and alkaline (pH roughly 7.6-8.6); use a conditioner that handles chloramine. See " + BASE + "/san-diego/tap-water/", "", "## Guides", ""]
+    for e in ALL:
+        ph_ = ph_s(e) if e["kind"] != "plant" or "ph" in e else ""
+        if e["kind"] == "plant":
+            L.append(f"### {e['name']} ({e['sci']}) - plant")
+            L.append(f"URL: {BASE}/care/{e['slug']}/")
+            L.append(f"Difficulty: {e['difficulty']}; height {e['height']}; light {e['light']}; CO2 {e['co2']}; placement {e['placement']}; growth {e['growth']}; temperature {temp_s(e)}; pH {ph_s(e)}.")
+        else:
+            L.append(f"### {e['name']} ({e['sci']}) - {e['kind']}")
+            L.append(f"URL: {BASE}/care/{e['slug']}/")
+            L.append(f"Adult size {e['size']}; minimum tank {e['tank']} gal; temperature {temp_s(e)}; pH {ph_s(e)}; difficulty {e['difficulty']}; temperament {e['temperament']}; social {e['social']}; diet {e['diet']}; lifespan {e['life']}.")
+        L.append(e["note"])
+        L.append("")
+    open(os.path.join(ROOT, "llms-full.txt"), "w", encoding="utf-8").write("\n".join(L))
 
 COMPARE_JS = r"""
 (function(){
