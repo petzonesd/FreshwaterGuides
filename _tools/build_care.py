@@ -407,7 +407,7 @@ def hub_page(h, by_slug):
         {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
         {"@type": "ListItem", "position": 2, "name": "Care Guides", "item": BASE + "/care/"},
         {"@type": "ListItem", "position": 3, "name": h1, "item": BASE + path}]}
-    out = [head(title, desc, path, f'<script type="application/ld+json">{json.dumps(ld)}</script>\n<script type="application/ld+json">{json.dumps(bc)}</script>'), HEAD_NAV,
+    out = [head(title, desc, path, f'<script type="application/ld+json">{json.dumps(ld)}</script>\n<script type="application/ld+json">{json.dumps(bc)}</script>\n<script type="application/ld+json">{json.dumps(petstore_ld())}</script>'), HEAD_NAV,
            '<main id="main">\n<div class="container article care-index">',
            f'<p class="breadcrumb"><a href="/">Home</a> / <a href="/care/">Care Guides</a> / {E(h1)}</p>',
            f'<h1>{E(h1)}</h1>',
