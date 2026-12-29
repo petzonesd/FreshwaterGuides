@@ -585,3 +585,9 @@ Next up: glass-catfish, upside-down-catfish, bumblebee-catfish, sailfin-pleco an
 NOTE: checked from general hobby knowledge (unattended).
 - glass-catfish, upside-down-catfish, bumblebee-catfish, festivum-cichlid, green-terror, sailfin-pleco, rubber-lip-pleco, kissing-gourami: ranges, sizes, scientific names checked, OK; no changes.
 Next up: continue care_data3 in order after kissing-gourami.
+
+## 2026-12-29 (8 entries: chocolate-gourami .. julidochromis)
+NOTE: checked from general hobby knowledge (unattended).
+- julidochromis: min tank 30 -> 40 gal (guide covers J. marlieri/regani relatives that reach about 6 in; 30 gal only suits J. ornatus/transcriptus).
+- chocolate-gourami, peppered-cory, iridescent-shark, jewel-cichlid, midas-cichlid, peacock-cichlid, frontosa-cichlid: ranges, sizes, scientific names checked, OK; no changes.
+Next up: daffodil-cichlid, moonlight-gourami, malaysian-trumpet-snail and the rest of care_data3 in order.

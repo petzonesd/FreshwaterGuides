@@ -1,5 +1,8 @@
 # Coverage: species Pet Zone sells that still lack a guide
 
+## 2026-12-29 update
+Guides: 707 (+0; re-scanned ~230 genera against data.json: only rare/non-retail genera missing, e.g. Girardinichthys, Characodon, Beaufortia, Marcusenius, Clarias, Lates; clown killifish already guided; no padding). Real photos: 27 of 707 (680 lack one). data.json ~675 KB raw (over 400 KB line; slimming proposal stands). Note: clone must be unshallowed before rebuild or datePublished is rewritten wrongly. All QA suites green; only validate flag is guides/aquarium-dechlorinator-guide title 63 chars (other task's page).
+
 ## 2026-12-27 update
 Guides: 707 (+0; staples saturated, no padding; Pet Zone sitemap index reachable via TinyFish but product sitemaps not re-read today, held candidates unchanged and listed below). Still unguided and unsure of data, for Roger: UFO loach and the other unsure names from 12-24/12-25. Real photos: 27 of 707 (680 lack one). data.json ~675 KB raw (over 400 KB line). Upgrade: /labels/ mini label (about 2.6 x 1 in, 30 per sheet). Note: build after a full (non-shallow) clone corrected datePublished on ~660 pages.
 
