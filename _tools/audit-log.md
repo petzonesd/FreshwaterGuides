@@ -591,3 +591,9 @@ NOTE: checked from general hobby knowledge (unattended).
 - julidochromis: min tank 30 -> 40 gal (guide covers J. marlieri/regani relatives that reach about 6 in; 30 gal only suits J. ornatus/transcriptus).
 - chocolate-gourami, peppered-cory, iridescent-shark, jewel-cichlid, midas-cichlid, peacock-cichlid, frontosa-cichlid: ranges, sizes, scientific names checked, OK; no changes.
 Next up: daffodil-cichlid, moonlight-gourami, malaysian-trumpet-snail and the rest of care_data3 in order.
+
+## 2026-12-30 (8 entries: daffodil-cichlid .. golden-dwarf-danio)
+NOTE: rope-fish checked against Seriously Fish (adult tank 150x60x60 cm, ~540 L; 23-30 C; pH 6.0-7.5); others from general hobby knowledge (unattended).
+- rope-fish: min tank 75 -> 150 gal (Seriously Fish lists ~143 US gal for an adult; wild fish can reach about 35 in), tank-size tip added.
+- daffodil-cichlid, moonlight-gourami, malaysian-trumpet-snail, exclamation-point-rasbora, pretty-tetra, royal-tetra, golden-dwarf-danio: ranges, sizes, scientific names checked, OK; no changes.
+Next up: thick-lipped-gourami, frogmouth-catfish and the rest of care_data3 in order.

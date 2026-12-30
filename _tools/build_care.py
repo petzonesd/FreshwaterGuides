@@ -325,6 +325,7 @@ def index_page(by_slug):
             hay = " ".join([e["name"], e["sci"]] + e["aka"]).lower()
             out.append(f'<li data-hay="{E(hay)}"><a href="/care/{e["slug"]}/"><strong>{E(e["name"])}</strong><em>{E(e["sci"])}</em><span>{E(meta)}</span></a></li>')
         out.append("</ul></section>")
+    out.append('<div class="related"><h3>Quick answer lists</h3><ul>' + "".join(f'<li><a href="/care/{x[0]}/">{E(x[1])}</a></li>' for x in LISTS) + '</ul></div>')
     out.append('<div class="related"><h3>Browse by group</h3><ul>' + "".join(f'<li><a href="/care/{h[0]}/">{E(h[1])}</a></li>' for h in HUBS) + '</ul></div>')
     out.append('<div class="callout"><strong>Own a fish store or run tank displays?</strong> Our <a href="/labels/">care label printer</a> turns a stock list into printable tank labels with QR codes to these guides.</div>')
     out.append('<div class="author-box"><strong>Pet Zone SD Team</strong> — Freshwater Guides is written and reviewed by the team behind Pet Zone Tropical Fish, a San Diego aquarium retailer. Care facts are general guidance, not a guarantee for any individual animal.</div>')
@@ -427,6 +428,97 @@ def hub_page(h, by_slug):
     out.append("</body>\n</html>\n")
     return "\n".join(out)
 
+
+# ---- Answer lists: "best fish for a N gallon tank" style pages built from guide data ----
+_PEST = {"malaysian-trumpet-snail", "bladder-snail", "ramshorn-snail", "rosy-red-minnow"}
+
+def _calm(e):
+    if e["slug"] in _PEST:
+        return False
+    t = e["temperament"].lower()
+    return not re.search(r"semi-aggress|predat|nip|territorial|bully|bullies", t)
+
+LISTS = [
+ ("best-fish-for-5-gallon-tank", "Best Fish for a 5 Gallon Tank", "Best Fish for a 5 Gallon Tank (Beginner Picks)",
+  "Beginner-friendly freshwater fish and shrimp that can live in a 5 gallon tank, with adult size, group size and what to avoid.", 5, "fish"),
+ ("best-fish-for-10-gallon-tank", "Best Fish for a 10 Gallon Tank", "Best Fish for a 10 Gallon Tank (Beginner Picks)",
+  "Beginner-friendly freshwater fish for a 10 gallon tank: adult size, group size and temperament from our care guides, plus how many fit.", 10, "fish"),
+ ("best-fish-for-20-gallon-tank", "Best Fish for a 20 Gallon Tank", "Best Fish for a 20 Gallon Tank (Beginner Picks)",
+  "Peaceful, beginner-friendly freshwater fish for a 20 gallon tank, with adult size and group size from our care guides.", 20, "fish"),
+ ("best-low-light-aquarium-plants", "Best Low Light Aquarium Plants", "Best Low Light Aquarium Plants for Beginners",
+  "Aquarium plants that grow under low or moderate light with no CO2: placement, difficulty and where to plant each one.", 0, "plant"),
+]
+
+def _list_items(by_slug, n, kind):
+    out = []
+    for e in by_slug.values():
+        if kind == "plant":
+            if e["kind"] == "plant" and e["difficulty"] == "Beginner" and e["light"].lower().startswith("low"):
+                out.append(e)
+        elif n == 5:
+            if e["kind"] in ("fish", "invert") and e["tank"] <= 5 and e["difficulty"] == "Beginner" and _calm(e):
+                out.append(e)
+        elif e["kind"] == "fish" and (n == 20 and 10 < e["tank"] <= 20 or n == 10 and e["tank"] <= 10) and e["difficulty"] == "Beginner" and _calm(e):
+            out.append(e)
+    return sorted(out, key=lambda x: (x.get("tank", 0), x["name"]))
+
+def _list_faq(n, kind, items):
+    if kind == "plant":
+        return [("Do aquarium plants need CO2 or strong light?", "No. The plants on this list grow under low to moderate light without added CO2. They grow slowly, so they also need less trimming."),
+                ("Which low light plants can I attach instead of planting?", "Anubias, java fern and similar rhizome plants are tied or glued to wood or rock. Burying the rhizome in gravel can rot it.")]
+    smallest = [e["name"] for e in items[:3]]
+    q = [(f"How many fish can I keep in a {n} gallon tank?",
+          f"Stock by adult size and by group size, not by a fixed fish-per-gallon rule. A school of 6 tiny fish such as {smallest[0] if smallest else 'a small tetra'} needs only a few gallons of room, but many schooling species need to be kept in groups of 6 or more. Start light in a cycled tank and add a few fish at a time."),
+         (f"Can I put a betta in a {n} gallon tank?",
+          "Yes, a single betta suits a heated, filtered tank of 5 gallons or more. Keep only one male betta per tank and choose calm tankmates in 10 gallons or larger, or keep it alone." if n >= 5 else "A single betta suits a heated, filtered 5 gallon tank or larger.")]
+    return q
+
+def list_page(L, by_slug):
+    slug, h1, title, desc, n, kind = L
+    assert len(title) <= 60 and len(desc) <= 160, (slug, len(title), len(desc))
+    items = _list_items(by_slug, n, kind)
+    assert len(items) >= 5, slug
+    path = f"/care/{slug}/"
+    if kind == "plant":
+        lede = f"The easiest aquarium plants are the {len(items)} below: they grow in low light without CO2 and forgive missed fertilizer."
+        what = "Low light plants"
+    else:
+        lede = f"For a {n} gallon tank, choose small, peaceful, beginner-friendly fish and keep schooling species in groups of 6 or more. The {len(items)} fish below all list {n} gallons or less as the minimum in our guides." + (" Every fish on the 10 gallon list fits here too, with more room for a larger group." if n == 20 else "")
+        what = f"Beginner fish for {n} gallons"
+    faqs = _list_faq(n, kind, items)
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "description": desc, "url": BASE + path,
+          "publisher": {"@type": "Organization", "name": "Freshwater Guides", "url": BASE + "/"},
+          "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".lede-line"]},
+          "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{BASE}/care/{e['slug']}/", "name": e["name"]} for i, e in enumerate(items)]}}
+    bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
+        {"@type": "ListItem", "position": 2, "name": "Care Guides", "item": BASE + "/care/"},
+        {"@type": "ListItem", "position": 3, "name": h1, "item": BASE + path}]}
+    fld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}
+    out = [head(title, desc, path, "\n".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in (ld, bc, fld, petstore_ld()))), HEAD_NAV,
+           '<main id="main">\n<div class="container article care-index">',
+           f'<p class="breadcrumb"><a href="/">Home</a> / <a href="/care/">Care Guides</a> / {E(h1)}</p>',
+           f'<h1>{E(h1)}</h1>',
+           f'<p class="byline"><span>By Pet Zone SD Team</span><span>Updated @@MODLONG@@</span><span>{len(items)} picks</span></p>',
+           f'<p class="lede-line"><strong>{E(lede)}</strong></p>',
+           f'<section class="care-group"><h2>{E(what)}</h2><ul class="care-grid">']
+    for e in items:
+        meta = f"{e['light']} light · {e['placement']}" if e["kind"] == "plant" else f"{e['size']} · {e['social']} · {e['tank']}+ gal"
+        out.append(f'<li><a href="/care/{e["slug"]}/"><strong>{E(e["name"])}</strong><em>{E(e["sci"])}</em><span>{E(meta)}</span></a></li>')
+    out.append("</ul></section>")
+    if kind == "fish":
+        out.append('<h2>Before you buy</h2><ul><li>Cycle the tank first; a new tank has no bacteria to process fish waste. See the <a href="/guides/cycle-a-fish-tank/">cycling guide</a>.</li>'
+                   '<li>Pick one main fish group, then check the temperature and pH ranges of each guide overlap. The <a href="/care/compare/">fit checker</a> does this for you.</li>'
+                   '<li>Small tanks swing in temperature and water quality faster, so test the water and change a little each week. San Diego tap water is hard; see <a href="/san-diego/tap-water/">tap water in San Diego</a>.</li>'
+                   '<li>Check adult size. Some small fish in the store grow much larger than a 5 or 10 gallon tank allows.</li></ul>')
+    out.append("<h2>Frequently asked questions</h2>" + "".join(f"<h3>{E(q)}</h3><p>{E(a)}</p>" for q, a in faqs))
+    out.append('<div class="related"><h3>Browse more</h3><ul><li><a href="/care/">All care guides</a></li>' + "".join(f'<li><a href="/care/{x[0]}/">{E(x[1])}</a></li>' for x in LISTS if x[0] != slug) + '<li><a href="/care/compare/">Fish compatibility fit check</a></li><li><a href="/labels/">Print care labels</a></li></ul></div>')
+    out.append(store_block())
+    out.append("</div>\n</main>")
+    out.append(footer_html())
+    out.append("</body>\n</html>\n")
+    return "\n".join(out)
+
 def page_lastmod(p):
     """lastmod for a care URL = the page's own (content-aware) modified date."""
     try:
@@ -478,6 +570,8 @@ def main():
         assert hub_for(e), "no hub for " + e["slug"]
     for h in HUBS:
         write(f"/care/{h[0]}/index.html", hub_page(h, by_slug))
+    for L in LISTS:
+        write(f"/care/{L[0]}/index.html", list_page(L, by_slug))
     write("/care/index.html", index_page(by_slug))
     data = []
     tapset = []
@@ -518,7 +612,7 @@ def main():
     sm = open(sm_path, encoding="utf-8").read()
     sm = re.sub(r"<url><loc>https://freshwaterguides\.com/care/.*?</url>\n?", "", sm)
     write_compare()
-    new = [("/care/", "0.8"), ("/care/compare/", "0.6")] + [(f"/care/{h[0]}/", "0.7") for h in HUBS] + [(f"/care/{e['slug']}/", "0.6") for e in ALL]
+    new = [("/care/", "0.8"), ("/care/compare/", "0.6")] + [(f"/care/{h[0]}/", "0.7") for h in HUBS] + [(f"/care/{L[0]}/", "0.7") for L in LISTS] + [(f"/care/{e['slug']}/", "0.6") for e in ALL]
     block = "".join(f"<url><loc>{BASE}{p}</loc><lastmod>{page_lastmod(p)}</lastmod><changefreq>monthly</changefreq><priority>{pr}</priority></url>\n" for p, pr in new)
     sm = sm.replace("</urlset>", block + "</urlset>")
     open(sm_path, "w", encoding="utf-8").write(sm)
@@ -529,6 +623,8 @@ def main():
     ll = re.split(r"\n## Care guides\n", ll)[0].rstrip("\n") + "\n"
     ll += "\n## Care guides\n\n"
     ll += f"- [Care Guides index]({BASE}/care/): Quick care facts (tank size, temperature, pH, temperament, difficulty) for {len(ALL)} common freshwater fish, shrimp, snails and plants.\n"
+    for L in LISTS:
+        ll += f"- [{L[1]}]({BASE}/care/{L[0]}/): {L[3]}\n"
     ll += f"- [Fish compatibility fit check]({BASE}/care/compare/): Pick two or more species and see shared temperature and pH ranges, tank size and tankmate warnings.\n"
     ll += f"- [Care label printer]({BASE}/labels/): A free tool for aquarium stores to print tank labels and take-home care sheets with QR codes to the care guides.\n"
     ll += f"- [Care facts embed]({BASE}/embed/): A free snippet that adds species care facts to fish, shrimp and plant product pages, with a link back to the full guide.\n"
