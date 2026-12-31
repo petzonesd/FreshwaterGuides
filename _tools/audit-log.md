@@ -597,3 +597,9 @@ NOTE: rope-fish checked against Seriously Fish (adult tank 150x60x60 cm, ~540 L;
 - rope-fish: min tank 75 -> 150 gal (Seriously Fish lists ~143 US gal for an adult; wild fish can reach about 35 in), tank-size tip added.
 - daffodil-cichlid, moonlight-gourami, malaysian-trumpet-snail, exclamation-point-rasbora, pretty-tetra, royal-tetra, golden-dwarf-danio: ranges, sizes, scientific names checked, OK; no changes.
 Next up: thick-lipped-gourami, frogmouth-catfish and the rest of care_data3 in order.
+
+## 2026-12-31 (8 entries: thick-lipped-gourami .. threadfin-acara)
+NOTE: six-barred-distichodus checked against Seriously Fish (max 75 cm SL, rarely over 40 cm in aquaria; bare-minimum tank 240x90x60 cm ~342 US gal; 22-26 C; pH 6.0-7.5; eats most plants); others from general hobby knowledge (unattended).
+- six-barred-distichodus: size 12-16 in -> 16-24 in (wild to 30 in), min tank 150 -> 340 gal, temp 75-82 -> 72-80 F, tank-size tip updated.
+- thick-lipped-gourami, frogmouth-catfish, pike-cichlid, panda-garra, snowball-pleco, red-terror, threadfin-acara: ranges, sizes, scientific names checked, OK; no changes.
+Next up: green-phantom-pleco, head-and-tail-light-tetra and the rest of care_data3 in order.

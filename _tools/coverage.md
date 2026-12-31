@@ -1,5 +1,8 @@
 # Coverage: species Pet Zone sells that still lack a guide
 
+## 2026-12-31 update
+Guides: 707 (+0; no catalog fetch today, nothing new to add; no padding). Real photos: 27 of 707 (680 lack one). data.json ~675 KB raw (over 400 KB line; slimming proposal stands). Audit: six-barred distichodus corrected (min tank 340 gal). All QA suites green; only validate flag is guides/aquarium-dechlorinator-guide title 63 chars (other task's page).
+
 ## 2026-12-29 update
 Guides: 707 (+0; re-scanned ~230 genera against data.json: only rare/non-retail genera missing, e.g. Girardinichthys, Characodon, Beaufortia, Marcusenius, Clarias, Lates; clown killifish already guided; no padding). Real photos: 27 of 707 (680 lack one). data.json ~675 KB raw (over 400 KB line; slimming proposal stands). Note: clone must be unshallowed before rebuild or datePublished is rewritten wrongly. All QA suites green; only validate flag is guides/aquarium-dechlorinator-guide title 63 chars (other task's page).
 
