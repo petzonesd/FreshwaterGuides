@@ -603,3 +603,9 @@ NOTE: six-barred-distichodus checked against Seriously Fish (max 75 cm SL, rarel
 - six-barred-distichodus: size 12-16 in -> 16-24 in (wild to 30 in), min tank 150 -> 340 gal, temp 75-82 -> 72-80 F, tank-size tip updated.
 - thick-lipped-gourami, frogmouth-catfish, pike-cichlid, panda-garra, snowball-pleco, red-terror, threadfin-acara: ranges, sizes, scientific names checked, OK; no changes.
 Next up: green-phantom-pleco, head-and-tail-light-tetra and the rest of care_data3 in order.
+
+## 2027-01-01 (8 entries: green-phantom-pleco .. african-banded-barb)
+NOTE: checked from general hobby knowledge (unattended; no browser).
+- green-phantom-pleco: size 6-8 -> 8-10 in (hobby sources commonly list L200 near 10 in), min tank 55 -> 75 gal, note updated.
+- head-and-tail-light-tetra, glowlight-rasbora, salt-and-pepper-cory, vampire-shrimp, red-eye-puffer, clown-killifish, african-banded-barb: ranges, sizes, scientific names checked, OK; no changes.
+Next up: continue care_data3 in order after african-banded-barb.

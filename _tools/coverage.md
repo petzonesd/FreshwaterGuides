@@ -297,3 +297,6 @@ Guides: 707 (+0 new species; aliases: red/black tibee shrimp -> caridina-shrimp,
 
 ## 2026-12-30 update
 Guides: 707 (+0 new species; catalog saturated, held-list unchanged from 2026-12-28). New answer-list pages built from guide data (not guides): best fish for 5/10/20 gallon tanks and best low-light plants. Audit: rope fish min tank 75 -> 150 gal. Real photos: unchanged (no browser, none added). data.json ~660 KB raw (over 400 KB line).
+
+## 2027-01-01 update
+Guides: 707 (+0; catalog saturated, held-list unchanged from 2026-12-28; Pet Zone sitemap not re-fetched today). New answer-list pages built from guide data: best fish for a 30 gallon tank, best beginner fish for San Diego tap water (pH-based), best beginner shrimp and snails. Audit: green phantom pleco size/tank corrected. Real photos: unchanged (27 of 707 per last count; none added, no browser).

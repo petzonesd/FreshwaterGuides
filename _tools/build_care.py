@@ -445,6 +445,12 @@ LISTS = [
   "Beginner-friendly freshwater fish for a 10 gallon tank: adult size, group size and temperament from our care guides, plus how many fit.", 10, "fish"),
  ("best-fish-for-20-gallon-tank", "Best Fish for a 20 Gallon Tank", "Best Fish for a 20 Gallon Tank (Beginner Picks)",
   "Peaceful, beginner-friendly freshwater fish for a 20 gallon tank, with adult size and group size from our care guides.", 20, "fish"),
+ ("best-fish-for-30-gallon-tank", "Best Fish for a 30 Gallon Tank", "Best Fish for a 30 Gallon Tank (Beginner Picks)",
+  "Peaceful, beginner-friendly freshwater fish for a 30 gallon tank, with adult size and group size from our care guides.", 30, "fish"),
+ ("best-fish-for-san-diego-tap-water", "Best Fish for San Diego Tap Water", "Best Beginner Fish for San Diego Tap Water",
+  "Beginner fish whose pH range suits San Diego's hard, alkaline tap water, with tank size and group size from our care guides.", 0, "hard"),
+ ("best-beginner-shrimp-and-snails", "Best Beginner Shrimp and Snails", "Best Beginner Shrimp and Snails for Aquariums",
+  "Easy freshwater shrimp and snails for beginners: adult size, minimum tank and what each one needs, from our care guides.", 0, "invert"),
  ("best-low-light-aquarium-plants", "Best Low Light Aquarium Plants", "Best Low Light Aquarium Plants for Beginners",
   "Aquarium plants that grow under low or moderate light with no CO2: placement, difficulty and where to plant each one.", 0, "plant"),
 ]
@@ -452,17 +458,32 @@ LISTS = [
 def _list_items(by_slug, n, kind):
     out = []
     for e in by_slug.values():
-        if kind == "plant":
+        if kind == "hard":
+            lo, hi = e["ph"] if isinstance(e["ph"], tuple) else (0, 0)
+            if e["kind"] == "fish" and e["difficulty"] == "Beginner" and _calm(e) and (lo >= 7.0 or hi >= 7.8):
+                out.append(e)
+        elif kind == "invert":
+            if e["kind"] == "invert" and e["difficulty"] == "Beginner" and _calm(e):
+                out.append(e)
+        elif kind == "plant":
             if e["kind"] == "plant" and e["difficulty"] == "Beginner" and e["light"].lower().startswith("low"):
                 out.append(e)
         elif n == 5:
             if e["kind"] in ("fish", "invert") and e["tank"] <= 5 and e["difficulty"] == "Beginner" and _calm(e):
                 out.append(e)
-        elif e["kind"] == "fish" and (n == 20 and 10 < e["tank"] <= 20 or n == 10 and e["tank"] <= 10) and e["difficulty"] == "Beginner" and _calm(e):
+        elif e["kind"] == "fish" and (n == 30 and 20 < e["tank"] <= 30 or n == 20 and 10 < e["tank"] <= 20 or n == 10 and e["tank"] <= 10) and e["difficulty"] == "Beginner" and _calm(e):
             out.append(e)
     return sorted(out, key=lambda x: (x.get("tank", 0), x["name"]))
 
 def _list_faq(n, kind, items):
+    if kind == "hard":
+        return [("Is San Diego tap water good for aquarium fish?", "It suits fish that like hard, alkaline water, such as livebearers, many barbs and rift lake cichlids, once the water is treated with a conditioner that handles chloramine. Soft-water fish from blackwater streams often do better with tap blended with RO/DI water."),
+                ("Do I need to adjust the pH of tap water?", "Usually no. Chasing pH with chemicals causes swings that stress fish more than steady, hard water does. Choose fish that suit your water and acclimate them slowly."),
+                ("Does San Diego tap water contain chloramine?", "Yes, the city disinfects with chloramine, so use a water conditioner labeled for chloramine at every water change. See our tap water guide for details.")]
+    if kind == "invert":
+        return [("What is the easiest shrimp for a beginner?", "Neocaridina (cherry-type) shrimp are the usual first choice because they tolerate a wide range of water, breed easily and stay small. Amano shrimp are also hardy but do not breed in freshwater."),
+                ("Can shrimp and snails live together?", "Yes, most peaceful snails and shrimp share a tank well. Avoid assassin snails with shrimp, since they hunt other snails and may harass small shrimp."),
+                ("Do shrimp need a cycled tank?", "Yes. Shrimp are sensitive to ammonia and nitrite, so add them only after the tank is fully cycled and the plants and biofilm are established. See the cycling guide.")]
     if kind == "plant":
         return [("Do aquarium plants need CO2 or strong light?", "No. The plants on this list grow under low to moderate light without added CO2. They grow slowly, so they also need less trimming."),
                 ("Which low light plants can I attach instead of planting?", "Anubias, java fern and similar rhizome plants are tied or glued to wood or rock. Burying the rhizome in gravel can rot it.")]
@@ -482,6 +503,12 @@ def list_page(L, by_slug):
     if kind == "plant":
         lede = f"The easiest aquarium plants are the {len(items)} below: they grow in low light without CO2 and forgive missed fertilizer."
         what = "Low light plants"
+    elif kind == "hard":
+        lede = f"San Diego tap water is hard and alkaline, so choose fish that accept a high pH. The {len(items)} beginner-friendly fish below list a pH range that reaches into the high 7s or above in our guides."
+        what = "Beginner fish for hard water"
+    elif kind == "invert":
+        lede = f"The easiest freshwater invertebrates are the {len(items)} shrimp and snails below, all rated beginner in our care guides once the tank is cycled."
+        what = "Beginner shrimp and snails"
     else:
         lede = f"For a {n} gallon tank, choose small, peaceful, beginner-friendly fish and keep schooling species in groups of 6 or more. The {len(items)} fish below all list {n} gallons or less as the minimum in our guides." + (" Every fish on the 10 gallon list fits here too, with more room for a larger group." if n == 20 else "")
         what = f"Beginner fish for {n} gallons"
@@ -506,7 +533,7 @@ def list_page(L, by_slug):
         meta = f"{e['light']} light · {e['placement']}" if e["kind"] == "plant" else f"{e['size']} · {e['social']} · {e['tank']}+ gal"
         out.append(f'<li><a href="/care/{e["slug"]}/"><strong>{E(e["name"])}</strong><em>{E(e["sci"])}</em><span>{E(meta)}</span></a></li>')
     out.append("</ul></section>")
-    if kind == "fish":
+    if kind in ("fish", "hard", "invert"):
         out.append('<h2>Before you buy</h2><ul><li>Cycle the tank first; a new tank has no bacteria to process fish waste. See the <a href="/guides/cycle-a-fish-tank/">cycling guide</a>.</li>'
                    '<li>Pick one main fish group, then check the temperature and pH ranges of each guide overlap. The <a href="/care/compare/">fit checker</a> does this for you.</li>'
                    '<li>Small tanks swing in temperature and water quality faster, so test the water and change a little each week. San Diego tap water is hard; see <a href="/san-diego/tap-water/">tap water in San Diego</a>.</li>'
